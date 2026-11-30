@@ -1,6 +1,9 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { CLUB } from '@/content/club'
+import { FaFacebookF, FaInstagram } from 'react-icons/fa'
+import { FcGoogle } from 'react-icons/fc'
+import type { IconType } from 'react-icons'
 import { ButtonLink } from '@/components/ui/button'
 
 const COLUMNS = [
@@ -34,11 +37,13 @@ const LEGAL = [
   { label: 'CGV', href: '/cgv' },
 ]
 
+type Social = { label: string; href: string; Icon: IconType }
+
 const SOCIALS = [
-  { label: 'Instagram', href: CLUB.social.instagram },
-  { label: 'Facebook', href: CLUB.social.facebook },
-  { label: 'Google', href: CLUB.google.mapsUrl },
-].filter((social): social is { label: string; href: string } => Boolean(social.href))
+  { label: 'Instagram', href: CLUB.social.instagram, Icon: FaInstagram },
+  { label: 'Facebook', href: CLUB.social.facebook, Icon: FaFacebookF },
+  { label: 'Google', href: CLUB.google.mapsUrl, Icon: FcGoogle },
+].filter((social): social is Social => Boolean(social.href))
 
 export const SiteFooter = () => (
   <footer className="px-3 pb-3 sm:px-5 sm:pb-5">
@@ -64,8 +69,9 @@ export const SiteFooter = () => (
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-9 items-center rounded-full px-4 text-sm ring-1 ring-inset ring-white/30 transition-colors hover:bg-white hover:text-ink"
+                  className="press inline-flex h-10 items-center gap-2 rounded-full pl-3 pr-4 text-sm ring-1 ring-inset ring-white/30 hover:bg-white hover:text-ink"
                 >
+                  <social.Icon size={16} aria-hidden="true" />
                   {social.label}
                 </a>
               </li>

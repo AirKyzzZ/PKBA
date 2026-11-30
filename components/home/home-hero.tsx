@@ -29,12 +29,12 @@ export const HomeHero = ({ stageIds }: { stageIds: StageId[] }) => (
         Bassin d&apos;Arcachon
       </p>
 
-      <div className="pointer-events-none absolute bottom-[9.5rem] left-1/2 -z-10 h-[58%] -translate-x-[40%] sm:bottom-0 sm:h-[88%]">
+      <div className="pointer-events-none absolute bottom-[9.5rem] left-1/2 -z-10 h-[58%] -translate-x-[40%] sm:bottom-0 sm:h-[82%]">
         <Image
           src="/images/club/traceur-detoure.webp"
           alt=""
-          width={900}
-          height={1055}
+          width={749}
+          height={908}
           priority
           sizes="(min-width: 1024px) 40vw, 80vw"
           className="anim-rise h-full w-auto object-contain"
