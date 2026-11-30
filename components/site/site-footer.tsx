@@ -55,7 +55,7 @@ export const SiteFooter = () => (
         </ButtonLink>
       </div>
 
-      <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+      <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.7fr_1fr_1fr_1.2fr]">
         <div className="flex flex-col gap-4">
           <Link href="/" className="flex items-center gap-2.5" aria-label="PKBA, accueil">
             <Image src="/images/pkba-medaillon.png" alt="" width={40} height={40} className="h-10 w-10" />
