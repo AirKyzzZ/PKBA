@@ -35,7 +35,7 @@ type CommonProps = {
 
 const classesFor = ({ variant = 'primary', size = 'md', arrow = true, className }: Omit<CommonProps, 'children'>) =>
   cn(
-    'group inline-flex shrink-0 items-center gap-3 rounded-full font-semibold transition-colors duration-200 disabled:pointer-events-none disabled:opacity-40',
+    'press group inline-flex shrink-0 items-center gap-3 rounded-full font-semibold disabled:pointer-events-none disabled:opacity-40',
     SHELL[variant],
     arrow ? SIZE[size].arrowShell : SIZE[size].shell,
     className,
@@ -44,7 +44,7 @@ const classesFor = ({ variant = 'primary', size = 'md', arrow = true, className 
 const Puck = ({ variant = 'primary', size = 'md' }: { variant?: Variant; size?: Size }) => (
   <span
     aria-hidden="true"
-    className={cn('grid place-items-center rounded-full transition-transform duration-300 ease-out group-hover:rotate-45', PUCK[variant], SIZE[size].puck)}
+    className={cn('grid place-items-center rounded-full transition-transform duration-200 [transition-timing-function:var(--ease-out)] group-hover:rotate-45', PUCK[variant], SIZE[size].puck)}
   >
     <ArrowUpRight size={SIZE[size].icon} strokeWidth={2.25} />
   </span>

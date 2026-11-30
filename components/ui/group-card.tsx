@@ -21,7 +21,7 @@ export const GroupCard = ({ image, ages, title, text, href, className }: GroupCa
       alt=""
       fill
       sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-      className="-z-10 object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+      className="-z-10 object-cover transition-transform duration-700 [transition-timing-function:var(--ease-out)] group-hover:scale-105"
     />
     <span className="absolute inset-0 -z-10 bg-gradient-to-t from-primary-night via-primary-night/50 to-transparent" />
     <span className="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">{ages}</span>

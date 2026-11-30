@@ -1,24 +1,26 @@
-import Hero from '@/components/Hero'
-import VideoReportage from '@/components/VideoReportage'
-import Mission from '@/components/Mission'
-import Features from '@/components/Features'
-import ScheduleHighlight from '@/components/ScheduleHighlight'
+import { ClubSection } from '@/components/home/club-section'
+import { EventsStrip } from '@/components/home/events-strip'
+import { GroupsSection } from '@/components/home/groups-section'
+import { HistorySection } from '@/components/home/history-section'
+import { HomeHero } from '@/components/home/home-hero'
+import { StageBanner } from '@/components/home/stage-banner'
+import { TarifsSection } from '@/components/home/tarifs-section'
+import { VideoSection } from '@/components/home/video-section'
+import { getUpcomingEvents } from '@/content/events'
 import { getUpcomingStages } from '@/content/stages'
-import Location from '@/components/Location'
-import GalaSection from '@/components/GalaSection'
-import CTA from '@/components/CTA'
 
 export default function Home() {
+  const stageIds = getUpcomingStages().map((stage) => stage.id)
   return (
-    <div className="min-h-screen">
-      <Hero initialStageIds={getUpcomingStages().map((stage) => stage.id)} />
-      <VideoReportage />
-      <GalaSection />
-      <Mission />
-      <Location />
-      <Features />
-      <ScheduleHighlight initialStageIds={getUpcomingStages().map((stage) => stage.id)} />
-      <CTA />
-    </div>
+    <>
+      <HomeHero stageIds={stageIds} />
+      <ClubSection />
+      <GroupsSection />
+      <VideoSection />
+      <TarifsSection />
+      <StageBanner initialIds={stageIds} />
+      <EventsStrip initial={getUpcomingEvents(3)} />
+      <HistorySection />
+    </>
   )
 }

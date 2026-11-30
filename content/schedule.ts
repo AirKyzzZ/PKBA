@@ -97,3 +97,24 @@ export const PREINSCRIPTION_GROUP_OPTIONS: GroupOption[] = [
 
 export const PREINSCRIPTION_GROUP_VALUES: readonly string[] =
   PREINSCRIPTION_GROUP_OPTIONS.map((o) => o.value)
+
+const toMinutes = (hhmm: string) => {
+  const [h, m] = hhmm.trim().split('h').map(Number)
+  return h * 60 + (m || 0)
+}
+
+export const slotMinutes = (time: string): number => {
+  const [start, end] = time.split('/')
+  return toMinutes(end) - toMinutes(start)
+}
+
+export const getWeeklyTrainingHours = (schedule: ScheduleDay[] = WEEKLY_SCHEDULE): number =>
+  Math.floor(
+    schedule
+      .flatMap((day) => day.slots)
+      .filter((slot) => slot.category !== 'anniv')
+      .reduce((sum, slot) => sum + slotMinutes(slot.time), 0) / 60,
+  )
+
+export const getCoaches = (schedule: ScheduleDay[] = WEEKLY_SCHEDULE): string[] =>
+  Array.from(new Set(schedule.flatMap((day) => day.slots.flatMap((slot) => slot.coach.split('/').map((c) => c.trim())))))

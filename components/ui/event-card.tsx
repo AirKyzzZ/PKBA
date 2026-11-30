@@ -14,7 +14,7 @@ export const EventCard = ({ event }: { event: ClubEvent }) => {
   const end = event.endDate ? parts(event.endDate) : null
   const body = (
     <>
-      <div className="flex w-20 shrink-0 flex-col items-center justify-center rounded-2xl bg-ink py-3 text-white">
+      <div className="flex w-20 shrink-0 flex-col items-center self-start justify-center rounded-2xl bg-ink py-3 text-white">
         <span className="font-display text-4xl leading-none">{start.day}</span>
         <span className="text-xs">{start.month}</span>
       </div>
@@ -31,7 +31,7 @@ export const EventCard = ({ event }: { event: ClubEvent }) => {
       </div>
     </>
   )
-  const classes = 'flex gap-4 rounded-card bg-white p-4 shadow-card transition-shadow hover:shadow-lift'
+  const classes = 'lift flex gap-4 rounded-card bg-white p-4 shadow-card'
   return event.link ? (
     <Link href={event.link} className={classes}>
       {body}

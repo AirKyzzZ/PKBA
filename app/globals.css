@@ -5,6 +5,9 @@
 @layer base {
   :root {
     color-scheme: light;
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+    --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
   }
 
   html {
@@ -120,7 +123,95 @@
   }
 }
 
+@keyframes word-in {
+  from { clip-path: inset(100% 0 0 0); transform: translateY(8%); }
+  to { clip-path: inset(0 0 0 0); transform: translateY(0); }
+}
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes drop-in {
+  from { opacity: 0; transform: translateY(-120%); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zoom-out {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(-6px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(24px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes sheet-out {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(24px) scale(0.98); }
+}
+
 @layer utilities {
+  .anim-pop { animation: pop-in 180ms var(--ease-out) both; transform-origin: top center; }
+  .dialog-overlay[data-state='open'] { animation: fade-in 250ms var(--ease-out) both; }
+  .dialog-overlay[data-state='closed'] { animation: fade-out 200ms var(--ease-out) both; }
+  .dialog-sheet[data-state='open'] { animation: sheet-in 400ms var(--ease-drawer) both; }
+  .dialog-sheet[data-state='closed'] { animation: sheet-out 220ms var(--ease-out) both; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .anim-pop,
+    .dialog-sheet[data-state='open'] { animation: fade-in 200ms ease both; }
+    .dialog-sheet[data-state='closed'] { animation: fade-out 150ms ease both; }
+  }
+
+  .anim-word { animation: word-in 900ms var(--ease-out) both; }
+  .anim-rise { animation: rise-in 700ms var(--ease-out) both; }
+  .anim-drop { animation: drop-in 600ms var(--ease-out) both; }
+  .anim-zoom { animation: zoom-out 1600ms var(--ease-out) both; }
+  .anim-fade { animation: fade-in 600ms var(--ease-out) both; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .anim-word,
+    .anim-rise,
+    .anim-drop,
+    .anim-zoom {
+      animation: fade-in 300ms ease both;
+    }
+  }
+
+  .press {
+    transition-property: transform, background-color, color, box-shadow;
+    transition-duration: 160ms;
+    transition-timing-function: var(--ease-out);
+  }
+  .press:active { transform: scale(0.97); }
+
+  .lift {
+    transition-property: transform, box-shadow;
+    transition-duration: 250ms;
+    transition-timing-function: var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .lift:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(10, 36, 92, 0.08), 0 24px 48px -16px rgba(10, 36, 92, 0.28); }
+  }
+
   .text-balance {
     text-wrap: balance;
   }

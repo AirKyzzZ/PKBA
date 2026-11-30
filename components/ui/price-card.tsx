@@ -11,18 +11,19 @@ type PriceCardProps = {
   href: string
   cta?: string
   featured?: boolean
+  tone?: 'white' | 'cream'
 }
 
-export const PriceCard = ({ label, ages, price, unit = '/ an', features, href, cta = 'Se préinscrire', featured = false }: PriceCardProps) => (
+export const PriceCard = ({ label, ages, price, unit = '/ an', features, href, cta = 'Se préinscrire', featured = false, tone = 'white' }: PriceCardProps) => (
   <article
     className={cn(
-      'flex flex-col gap-6 rounded-card p-6 sm:p-7',
-      featured ? 'bg-primary text-white shadow-lift' : 'bg-white text-ink shadow-card',
+      'lift flex w-full flex-col gap-6 rounded-card p-6 sm:p-7',
+      featured ? 'bg-primary text-white shadow-lift' : tone === 'cream' ? 'bg-cream text-ink' : 'bg-white text-ink shadow-card',
     )}
   >
     <header className="flex items-center justify-between gap-3">
       <h3 className="text-base font-bold">{label}</h3>
-      <span className={cn('rounded-full px-2.5 py-1 text-xs font-semibold', featured ? 'bg-white text-primary' : 'bg-sky-50 text-primary')}>
+      <span className={cn('rounded-full px-2.5 py-1 text-xs font-semibold', featured || tone === 'cream' ? 'bg-white text-primary' : 'bg-sky-50 text-primary')}>
         {ages}
       </span>
     </header>

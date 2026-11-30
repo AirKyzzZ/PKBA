@@ -123,7 +123,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body>
+      <body className="page-mist">
         <CartProvider>
           <div className="min-h-screen flex flex-col">
             <SiteHeader />

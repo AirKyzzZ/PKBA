@@ -72,7 +72,7 @@ const ClubMenu = ({ pathname }: { pathname: string }) => {
         <ChevronDown size={16} aria-hidden="true" className={cn('transition-transform', open && 'rotate-180')} />
       </button>
       {open && (
-        <ul id="club-menu" className="absolute left-1/2 top-full mt-3 w-64 -translate-x-1/2 rounded-2xl bg-white p-2 shadow-lift">
+        <ul id="club-menu" className="anim-pop absolute left-1/2 top-full mt-3 w-64 -translate-x-1/2 rounded-2xl bg-white p-2 shadow-lift">
           {CLUB_NAV.map((link) => (
             <li key={link.href}>
               <Link
@@ -99,8 +99,8 @@ const MobileMenu = ({ pathname }: { pathname: string }) => {
         <Menu size={20} aria-hidden="true" />
       </Dialog.Trigger>
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-[60] bg-ink/40 backdrop-blur-sm" />
-        <Dialog.Content className="fixed inset-2 z-[70] flex flex-col overflow-y-auto rounded-panel bg-primary p-5 text-white focus:outline-none">
+        <Dialog.Overlay className="dialog-overlay fixed inset-0 z-[60] bg-ink/40 backdrop-blur-sm" />
+        <Dialog.Content className="dialog-sheet fixed inset-2 z-[70] flex flex-col overflow-y-auto rounded-panel bg-primary p-5 text-white focus:outline-none">
           <div className="flex items-center justify-between">
             <Dialog.Title className="font-display text-2xl">Menu</Dialog.Title>
             <Dialog.Close className="grid h-11 w-11 place-items-center rounded-full bg-white text-ink" aria-label="Fermer le menu">
@@ -155,7 +155,7 @@ export const SiteHeader = () => {
   const pathname = usePathname() ?? '/'
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-5">
-      <div className="pointer-events-auto mx-auto flex h-16 max-w-[84rem] items-center justify-between gap-4 rounded-full bg-white/95 pl-3 pr-2 shadow-card backdrop-blur sm:pl-4">
+      <div className="anim-drop pointer-events-auto mx-auto flex h-16 max-w-[84rem] items-center justify-between gap-4 rounded-full bg-white/95 pl-3 pr-2 shadow-card backdrop-blur sm:pl-4">
         <Logo />
         <nav aria-label="Navigation principale" className="hidden items-center lg:flex">
           {PRIMARY_NAV.slice(0, 1).map((link) => (

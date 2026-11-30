@@ -130,9 +130,9 @@ export default function StyleguidePage() {
 
       <Section title="Cartes" className="bg-sky-50">
         <div className="grid gap-4 sm:grid-cols-3 lg:max-w-xl">
-          <StatTile value="105" label="adhérents" />
-          <StatTile value="3" label="coachs diplômés" />
-          <StatTile value="18 h" label="par semaine" />
+          <StatTile value={105} label="adhérents" />
+          <StatTile value={3} label="coachs diplômés" />
+          <StatTile value={18} suffix=" h" label="par semaine" />
         </div>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <GroupCard image="/images/club/img_4917.jpg" ages="3-5 ans" title="Petits traceurs" text="Éveil, équilibre et premières roulades, en jouant." href="/horaires" />
