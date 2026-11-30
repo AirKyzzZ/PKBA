@@ -105,9 +105,9 @@ const Features = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
               { number: '3', label: 'Niveaux' },
-              { number: '16+', label: 'Heures/semaine' },
+              { number: '18+', label: 'Heures/semaine' },
               { number: '5', label: 'Jours/semaine' },
-              { number: '66', label: 'Adhérents' }
+              { number: '105', label: 'Adhérents' }
             ].map((stat, index) => (
               <motion.div
                 key={stat.label}

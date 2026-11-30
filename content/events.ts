@@ -66,11 +66,20 @@ export const events: ClubEvent[] = [
   },
   {
     id: 5,
-    title: 'Challenge interne PKBA et fête de Noël',
+    title: 'Téléthon de Gujan-Mestras',
     type: 'autre',
-    startDate: '2026-12-12',
+    startDate: '2026-12-05',
+    time: '10h-16h',
+    location: 'Gujan-Mestras, lieu exact à confirmer',
+    description: 'Le PKBA participe au Téléthon avec le club de pentathlon moderne. Un parcours en trois étapes, speed run, modules de parkour et tir au pistolet laser sur cible. Le tour coûte 2 € et tout est reversé à l\'AFM-Téléthon. Ouvert à tous, petits et grands.',
+  },
+  {
+    id: 12,
+    title: 'Challenge interne et fête de la nouvelle année',
+    type: 'autre',
+    startDate: '2027-01-16',
     location: '4 Av. de L\'actipôle, Gujan-Mestras',
-    description: 'Événement de fin d\'année du club, groupe par groupe : challenge interne PKBA suivi de la fête de Noël. Ouvert aux adhérents et à leurs familles.',
+    description: 'Événement du club pour bien commencer l\'année : challenge interne PKBA suivi de la fête de la nouvelle année. Ouvert aux adhérents et à leurs familles.',
     link: '/planning',
   },
   {
