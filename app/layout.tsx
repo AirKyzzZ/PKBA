@@ -1,13 +1,24 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
-import Header from '@/components/Header'
-import { getUpcomingStages } from '@/content/stages'
-import Footer from '@/components/Footer'
+import { SiteHeader } from '@/components/site/site-header'
+import { SiteFooter } from '@/components/site/site-footer'
 import { CartProvider } from '@/components/CartContext'
 import StructuredData from '@/components/StructuredData'
 
-const inter = Inter({ subsets: ['latin'] })
+const display = localFont({
+  src: './fonts/big-shoulders-stencil.woff2',
+  weight: '100 900',
+  display: 'swap',
+  variable: '--font-display',
+})
+
+const body = localFont({
+  src: './fonts/montserrat.woff2',
+  weight: '100 900',
+  display: 'swap',
+  variable: '--font-body',
+})
 
 export const metadata: Metadata = {
   title: 'PKBA - Parkour Bassin d\'Arcachon | Club de Parkour Associatif',
@@ -93,7 +104,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="fr">
+    <html lang="fr" className={`${display.variable} ${body.variable}`}>
       <head>
         <link rel="icon" href="/images/full_white.png" type="image/png" />
         <link rel="apple-touch-icon" href="/images/full_white.png" />
@@ -112,14 +123,14 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={inter.className}>
+      <body>
         <CartProvider>
           <div className="min-h-screen flex flex-col">
-            <Header initialStageIds={getUpcomingStages().map((stage) => stage.id)} />
+            <SiteHeader />
             <main className="flex-grow">
               {children}
             </main>
-            <Footer />
+            <SiteFooter />
           </div>
         </CartProvider>
       </body>

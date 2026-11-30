@@ -18,6 +18,11 @@ export const CLUB = {
     embedSrc:
       'https://www.google.com/maps?q=Parkour+Bassin+d%27Arcachon%2C+4+Av.+de+L%27actipole%2C+33470+Gujan-Mestras&output=embed',
   },
+  contact: {
+    phone: '06 60 14 71 44',
+    phoneHref: 'tel:+33660147144',
+    email: 'parkourBA33@gmail.com',
+  },
   social: {
     instagramHandle: 'parkourbassindarcachon',
     instagram: 'https://instagram.com/parkourbassindarcachon',
