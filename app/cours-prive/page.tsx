@@ -1,4 +1,4 @@
-import { CoursPrivePage } from '@/components/CoursPrivePage'
+import { CoursPrivePage } from '@/components/cours-prive/cours-prive-page'
 import { Metadata } from 'next'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'

@@ -1,4 +1,4 @@
-import { AnniversairesPage } from '@/components/AnniversairesPage'
+import { AnniversairesPage } from '@/components/anniversaires/anniversaires-page'
 
 export const metadata = {
   title: 'Anniversaires Parkour - PKBA Parkour Bassin d\'Arcachon',

@@ -1,4 +1,4 @@
-import { PrivatisationPage } from '@/components/PrivatisationPage'
+import { PrivatisationPage } from '@/components/privatisation/privatisation-page'
 
 export const metadata = {
   title: 'Privatiser la salle PKBA - Parkour à Gujan-Mestras',
