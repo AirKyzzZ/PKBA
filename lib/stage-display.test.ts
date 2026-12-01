@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { STAGES } from '@/content/stages'
-import { formatHours, getStageFormulesSummary, getStageWeeks } from './stage-display'
+import { formatDuration, formatHours, getHourBounds, getStageFormulesSummary, getStageWeeks, numberWord } from './stage-display'
 
 describe('stage display', () => {
   it('splits the Noël stage into two weeks', () => {
@@ -19,5 +19,16 @@ describe('stage display', () => {
     expect(getStageFormulesSummary(STAGES['noel-2026'])).toBe(
       'Journée 10 h à 16 h dès 8 ans, 25 €. Découverte 16 h à 17 h 30 dès 6 ans.',
     )
+  })
+
+  it('derives durations and bounds from hour ranges', () => {
+    expect(formatDuration('16h-17h30')).toBe('1 h 30')
+    expect(formatDuration('10h-16h')).toBe('6 h')
+    expect(getHourBounds('10h-16h')).toEqual({ start: '10 h', end: '16 h' })
+  })
+
+  it('spells small numbers in french', () => {
+    expect(numberWord(6)).toBe('six')
+    expect(numberWord(42)).toBe('42')
   })
 })

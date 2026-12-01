@@ -42,3 +42,25 @@ export const getStageFormulesSummary = (stage: StageConfig) => {
   const f2Price = stage.formule2Price === null ? '' : `, ${stage.formule2Price} €`
   return `Journée ${formatHours(f1.time)} dès ${f1.minAge} ans, ${f1.pricePerDay} €. Découverte ${formatHours(f2.time)} dès ${f2.minAge} ans${f2Price}.`
 }
+
+const NUMBER_WORDS = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze']
+
+export const numberWord = (value: number) => NUMBER_WORDS[value] ?? String(value)
+
+const toMinutes = (hour: string) => {
+  const [h, m] = hour.split('h')
+  return Number(h) * 60 + Number(m || 0)
+}
+
+export const getHourBounds = (range: string) => {
+  const [start, end] = range.split('-')
+  return { start: formatHours(start), end: formatHours(end) }
+}
+
+export const formatDuration = (range: string) => {
+  const [start, end] = range.split('-')
+  const total = toMinutes(end) - toMinutes(start)
+  const hours = Math.floor(total / 60)
+  const minutes = total % 60
+  return minutes ? `${hours} h ${minutes}` : `${hours} h`
+}

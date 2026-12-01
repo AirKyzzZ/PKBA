@@ -1,4 +1,4 @@
-import StagePage from '@/components/StagePage'
+import { StagePage } from '@/components/stage/stage-page'
 import { Metadata } from 'next'
 import { getUpcomingStages, FORMULES } from '@/content/stages'
 

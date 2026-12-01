@@ -3,12 +3,12 @@ import { cn } from '@/lib/cn'
 
 type Bubble = { title: string; text: string; className: string }
 
-export const HeroVisual = ({ bubbles }: { bubbles: Bubble[] }) => (
+export const HeroVisual = ({ bubbles, image = '/images/club/traceur-detoure.webp' }: { bubbles: Bubble[]; image?: string }) => (
   <div className="relative mx-auto aspect-square w-full max-w-[34rem]">
     <div className="anim-fade absolute inset-[8%] rounded-full border-2 border-dashed border-white/40 bg-white/5" />
     <div className="absolute inset-x-[14%] bottom-0 top-[2%]">
       <Image
-        src="/images/club/traceur-detoure.webp"
+        src={image}
         alt=""
         fill
         sizes="(min-width: 1024px) 30vw, 70vw"
