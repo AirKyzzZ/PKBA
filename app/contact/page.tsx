@@ -1,4 +1,4 @@
-import ContactPage from '@/components/ContactPage'
+import { ContactPage } from '@/components/contact/contact-page'
 
 export const metadata = {
   title: 'Contact PKBA - Parkour Bassin d\'Arcachon',
@@ -7,4 +7,4 @@ export const metadata = {
 
 export default function Contact() {
   return <ContactPage />
-} 
+}

@@ -1,4 +1,4 @@
-import { AgPage } from '@/components/AgPage'
+import { AgPage } from '@/components/ag/ag-page'
 import { Metadata } from 'next'
 
 export const metadata: Metadata = {

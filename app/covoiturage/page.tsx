@@ -1,4 +1,4 @@
-import { CovoituragePage } from '@/components/CovoituragePage'
+import { CovoituragePage } from '@/components/covoiturage/covoiturage-page'
 
 export const metadata = {
   title: 'Covoiturage - PKBA Parkour Bassin d\'Arcachon',
