@@ -1,29 +1,9 @@
-import { CoursPrivePage } from '@/components/CoursPrivePage'
-import { Metadata } from 'next'
+import { seoFor } from '@/lib/seo'
+import { CoursPrivePage } from '@/components/cours-prive/cours-prive-page'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
 
-export const metadata: Metadata = {
-  title: 'Cours privé de parkour, coaching individuel | PKBA Bassin d\'Arcachon',
-  description: 'Cours privé de parkour au PKBA : coaching individuel un à un, sur rendez-vous à Gujan-Mestras. Débloquer une figure, préparer une compétition, reprendre en confiance ou progresser plus vite, à votre rythme et dès 6 ans.',
-  keywords: 'cours privé parkour, coaching parkour individuel, cours particulier parkour, parkour Gujan-Mestras, parkour Bassin d\'Arcachon, coach parkour, progression parkour',
-  openGraph: {
-    title: 'Cours privé de parkour, coaching individuel | PKBA',
-    description: 'Coaching individuel un à un, sur rendez-vous à Gujan-Mestras. Une séance 100% personnalisée avec un coach diplômé du club.',
-    url: `${siteUrl}/cours-prive`,
-    siteName: 'PKBA - Club de Parkour Bassin d\'Arcachon',
-    type: 'website',
-    locale: 'fr_FR',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Cours privé de parkour, coaching individuel | PKBA',
-    description: 'Coaching individuel un à un, sur rendez-vous à Gujan-Mestras. Séance 100% personnalisée avec un coach du club.',
-  },
-  alternates: {
-    canonical: '/cours-prive',
-  },
-}
+export const metadata = seoFor('coursPrive')
 
 export default function CoursPrive() {
   return (

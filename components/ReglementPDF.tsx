@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { Download, FileText, User, Calendar, FileDown } from 'lucide-react'
-import { motion } from 'framer-motion'
+import { Button } from '@/components/ui/button'
 import jsPDF from 'jspdf'
 
 const ReglementPDF = () => {
@@ -421,70 +421,56 @@ const ReglementPDF = () => {
   }
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6 }}
-      className="bg-white rounded-xl shadow-lg p-6 border border-gray-200"
-    >
-      <div className="text-center mb-6">
-        <FileText size={48} className="mx-auto mb-4 text-primary" />
-        <h3 className="text-xl font-cheddar font-bold text-gray-900 mb-2">
-          Télécharger le Règlement
-        </h3>
-        <p className="text-gray-600 font-montserrat">
-          Choisissez le format qui vous convient le mieux
-        </p>
-      </div>
+    <div className="rounded-card bg-white p-5 text-ink shadow-card sm:p-8">
+      <p className="flex items-center gap-3 font-semibold">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-sky-50 text-primary">
+          <FileText size={20} aria-hidden="true" />
+        </span>
+        Choisissez le format qui vous convient le mieux
+      </p>
 
-      <div className="space-y-4 mb-6">
-        <div className="flex items-center text-sm text-gray-600">
-          <User size={16} className="mr-2" />
+      <ul className="mt-5 grid gap-2 text-sm text-ink-soft sm:grid-cols-3">
+        <li className="flex items-center gap-2 rounded-xl bg-sky-50 px-3 py-2.5">
+          <User size={16} aria-hidden="true" className="shrink-0 text-primary" />
           <span>Inclut un cadre de signature pour l'adhérent</span>
-        </div>
-        <div className="flex items-center text-sm text-gray-600">
-          <Calendar size={16} className="mr-2" />
+        </li>
+        <li className="flex items-center gap-2 rounded-xl bg-sky-50 px-3 py-2.5">
+          <Calendar size={16} aria-hidden="true" className="shrink-0 text-primary" />
           <span>Date de mise à jour automatique</span>
-        </div>
-        <div className="flex items-center text-sm text-gray-600">
-          <FileText size={16} className="mr-2" />
+        </li>
+        <li className="flex items-center gap-2 rounded-xl bg-sky-50 px-3 py-2.5">
+          <FileText size={16} aria-hidden="true" className="shrink-0 text-primary" />
           <span>Deux formats disponibles : PDF et HTML</span>
-        </div>
-      </div>
+        </li>
+      </ul>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <button
-          onClick={generatePDF}
-          disabled={isGenerating}
-          className="bg-primary hover:bg-secondary disabled:bg-gray-400 text-white font-montserrat font-semibold py-3 px-6 rounded-lg transition-colors duration-200 flex items-center justify-center"
-        >
+      <div className="mt-6 flex flex-wrap gap-3">
+        <Button onClick={generatePDF} disabled={isGenerating} arrow={false}>
           {isGenerating ? (
-            <>
-              <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white mr-2"></div>
+            <span className="inline-flex items-center gap-2">
+              <span className="h-5 w-5 animate-spin rounded-full border-b-2 border-white" aria-hidden="true" />
               Génération...
-            </>
+            </span>
           ) : (
-            <>
-              <Download size={20} className="mr-2" />
+            <span className="inline-flex items-center gap-2">
+              <Download size={18} aria-hidden="true" />
               Version PDF
-            </>
+            </span>
           )}
-        </button>
-
-        <button
-          onClick={generateHTML}
-          className="bg-secondary hover:bg-primary text-white font-montserrat font-semibold py-3 px-6 rounded-lg transition-colors duration-200 flex items-center justify-center"
-        >
-          <FileDown size={20} className="mr-2" />
-          Version HTML
-        </button>
+        </Button>
+        <Button onClick={generateHTML} variant="dark" arrow={false}>
+          <span className="inline-flex items-center gap-2">
+            <FileDown size={18} aria-hidden="true" />
+            Version HTML
+          </span>
+        </Button>
       </div>
 
-      <div className="mt-4 text-xs text-gray-500 text-center">
-        <p><strong>PDF :</strong> Format professionnel avec texte lisible, parfait pour l'impression et la signature électronique.</p>
-        <p><strong>HTML :</strong> Format léger, peut être ouvert dans n'importe quel navigateur et imprimé.</p>
+      <div className="mt-5 space-y-1 text-xs text-ink-muted">
+        <p><strong className="text-ink-soft">PDF :</strong> Format professionnel avec texte lisible, parfait pour l'impression et la signature électronique.</p>
+        <p><strong className="text-ink-soft">HTML :</strong> Format léger, peut être ouvert dans n'importe quel navigateur et imprimé.</p>
       </div>
-    </motion.div>
+    </div>
   )
 }
 

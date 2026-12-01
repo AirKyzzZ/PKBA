@@ -4,6 +4,9 @@ import {
   SCHEDULE_CATEGORIES,
   PREINSCRIPTION_GROUP_OPTIONS,
   PREINSCRIPTION_GROUP_VALUES,
+  slotMinutes,
+  getWeeklyTrainingHours,
+  getCoaches,
 } from '@/content/schedule'
 
 describe('WEEKLY_SCHEDULE', () => {
@@ -54,5 +57,20 @@ describe('PREINSCRIPTION_GROUP_OPTIONS', () => {
     expect(new Set(PREINSCRIPTION_GROUP_VALUES).size).toBe(
       PREINSCRIPTION_GROUP_VALUES.length,
     )
+  })
+})
+
+describe('schedule helpers', () => {
+  it('computes slot length in minutes', () => {
+    expect(slotMinutes('11h00 / 11h45')).toBe(45)
+    expect(slotMinutes('17h30 / 19h00')).toBe(90)
+  })
+
+  it('sums weekly training hours without birthdays', () => {
+    expect(getWeeklyTrainingHours()).toBe(18)
+  })
+
+  it('lists the three coaches', () => {
+    expect(getCoaches().sort()).toEqual(['Antoine', 'David', 'Victor'])
   })
 })

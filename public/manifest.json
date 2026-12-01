@@ -3,20 +3,21 @@
   "short_name": "PKBA",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#0ea5e9",
+  "background_color": "#F2F7FF",
+  "theme_color": "#006AFF",
   "icons": [
     {
-      "src": "/images/full_white.png",
+      "src": "/images/icon-192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "/images/full_white.png",
+      "src": "/images/icon-512.png",
       "type": "image/png",
-      "sizes": "512x512"
+      "sizes": "512x512",
+      "purpose": "any"
     }
-  ]
+  ],
+  "description": "Club de parkour associatif du Bassin d'Arcachon, à Gujan-Mestras.",
+  "lang": "fr"
 }
-
-

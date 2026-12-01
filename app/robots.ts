@@ -13,8 +13,6 @@ export default function robots(): MetadataRoute.Robots {
           '/_next/',
           '/checkout/',
           '/checkout/*',
-          '/donations/',
-          '/donations/*',
         ],
       },
       {
@@ -65,6 +63,11 @@ export default function robots(): MetadataRoute.Robots {
         ],
         crawlDelay: 1,
       },
+      ...['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended'].map((userAgent) => ({
+        userAgent,
+        allow: ['/', '/llms.txt'],
+        disallow: ['/api/', '/admin/', '/checkout/'],
+      })),
     ],
     sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/sitemap.xml`,
     host: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
