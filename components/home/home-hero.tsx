@@ -7,18 +7,24 @@ export const HomeHero = ({ stageIds }: { stageIds: StageId[] }) => (
   <section className="px-3 pt-3 sm:px-5 sm:pt-5">
     <div className="relative isolate mx-auto flex min-h-[44rem] max-w-[88rem] flex-col justify-end overflow-hidden rounded-panel bg-primary-night px-4 pb-4 pt-28 sm:h-[min(100svh-2.5rem,58rem)] sm:px-6 sm:pb-6">
       <Image
-        src="/images/club/hero-dune.webp"
+        src="/images/club/img_4970.jpg"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="anim-zoom -z-30 object-cover"
+        className="anim-zoom -z-30 object-cover object-[76%_center] sm:object-[70%_center]"
       />
-      <div className="absolute inset-0 -z-20 bg-gradient-to-b from-primary-night/50 via-transparent to-primary-night/60" />
+      <div className="absolute inset-0 -z-20 bg-gradient-to-t from-primary-night/85 via-primary-night/20 to-primary-night/40" />
 
       <p
         aria-hidden="true"
-        className="anim-word pointer-events-none absolute inset-x-0 top-24 -z-10 select-none text-center font-display text-[25vw] leading-[0.8] text-white sm:top-28 lg:text-[min(25vw,23rem)]"
+        className="anim-word pointer-events-none absolute inset-x-0 top-24 -z-10 select-none text-center font-display text-[25vw] leading-[0.8] text-white/25 sm:top-28 lg:text-[min(25vw,23rem)]"
+      >
+        Parkour
+      </p>
+      <p
+        aria-hidden="true"
+        className="anim-word pointer-events-none absolute inset-x-0 top-24 select-none text-center font-display text-[25vw] leading-[0.8] text-white mix-blend-overlay sm:top-28 lg:text-[min(25vw,23rem)]"
       >
         Parkour
       </p>
@@ -28,19 +34,6 @@ export const HomeHero = ({ stageIds }: { stageIds: StageId[] }) => (
       >
         Bassin d&apos;Arcachon
       </p>
-
-      <div className="pointer-events-none absolute bottom-[9.5rem] left-1/2 -z-10 h-[58%] -translate-x-[40%] sm:bottom-0 sm:h-[82%]">
-        <Image
-          src="/images/club/traceur-detoure.webp"
-          alt=""
-          width={749}
-          height={908}
-          priority
-          sizes="(min-width: 1024px) 40vw, 80vw"
-          className="anim-rise h-full w-auto object-contain"
-          style={{ animationDelay: '150ms' }}
-        />
-      </div>
 
       <div className="relative flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div className="anim-rise flex flex-col gap-4 rounded-card bg-white p-4 sm:max-w-md sm:p-6" style={{ animationDelay: '400ms' }}>
