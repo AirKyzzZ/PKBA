@@ -18,18 +18,18 @@ export const HomeHero = ({ stageIds }: { stageIds: StageId[] }) => (
 
       <p
         aria-hidden="true"
-        className="anim-word pointer-events-none absolute inset-x-0 top-24 -z-10 select-none text-center font-display text-[25vw] leading-[0.8] text-white/25 sm:top-28 lg:text-[min(25vw,23rem)]"
+        className="anim-word pointer-events-none absolute inset-x-0 top-28 -z-10 select-none text-center font-display text-[25vw] leading-[0.8] text-white/25 sm:top-32 lg:text-[min(25vw,23rem)]"
       >
         Parkour
       </p>
       <p
         aria-hidden="true"
-        className="anim-word pointer-events-none absolute inset-x-0 top-24 select-none text-center font-display text-[25vw] leading-[0.8] text-white mix-blend-overlay sm:top-28 lg:text-[min(25vw,23rem)]"
+        className="anim-word pointer-events-none absolute inset-x-0 top-28 select-none text-center font-display text-[25vw] leading-[0.8] text-white mix-blend-overlay sm:top-32 lg:text-[min(25vw,23rem)]"
       >
         Parkour
       </p>
       <p
-        className="anim-rise absolute left-5 top-[calc(6.5rem+21vw)] text-sm font-semibold text-white sm:left-12 sm:top-[calc(8rem+21vw)] sm:text-lg lg:top-[min(calc(8rem+21vw),27.5rem)]"
+        className="anim-rise absolute left-5 top-[calc(7.5rem+21vw)] text-sm font-semibold text-white sm:left-12 sm:top-[calc(9rem+21vw)] sm:text-lg lg:top-[min(calc(9rem+21vw),28.5rem)]"
         style={{ animationDelay: '250ms' }}
       >
         Bassin d&apos;Arcachon

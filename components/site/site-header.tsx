@@ -154,7 +154,7 @@ const MobileMenu = ({ pathname }: { pathname: string }) => {
 export const SiteHeader = () => {
   const pathname = usePathname() ?? '/'
   return (
-    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-5">
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-6 pt-6 sm:px-10 sm:pt-9">
       <div className="anim-drop pointer-events-auto mx-auto flex h-16 max-w-[84rem] items-center justify-between gap-4 rounded-full bg-white/95 pl-3 pr-2 shadow-card backdrop-blur sm:pl-4">
         <Logo />
         <nav aria-label="Navigation principale" className="hidden items-center lg:flex">
