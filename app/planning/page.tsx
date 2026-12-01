@@ -1,4 +1,4 @@
-import { PlanningPage } from '@/components/PlanningPage'
+import { PlanningPage } from '@/components/planning/planning-page'
 import { getEventsJsonLd } from '@/content/events'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://pkba.vertiflow.fr'
