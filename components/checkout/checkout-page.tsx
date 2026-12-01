@@ -3,8 +3,8 @@
 import Image from 'next/image'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { loadStripe } from '@stripe/stripe-js'
 import { Elements } from '@stripe/react-stripe-js'
+import { getStripe } from '@/lib/stripe-client'
 import { Minus, Plus, Shield, ShoppingBag, Trash2, Truck } from 'lucide-react'
 import { useCart } from '@/components/CartContext'
 import { Button } from '@/components/ui/button'
@@ -12,7 +12,6 @@ import { PageHero } from '@/components/ui/page-hero'
 import { formatEuros, roundEuros } from '@/lib/shop-pricing'
 import { CheckoutForm } from './checkout-form'
 
-const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!)
 
 const colorLabel = (color: string) => (color === 'white' ? 'Blanc' : color === 'black' ? 'Noir' : color)
 
@@ -157,7 +156,7 @@ export const CheckoutPage = () => {
         <div className="flex flex-col gap-6">
           <div className="rounded-panel bg-white p-5 shadow-card sm:p-8">
             <p className="mb-6 text-sm text-ink-muted">Les champs marqués d&apos;un * sont obligatoires.</p>
-            <Elements stripe={stripePromise} options={{ locale: 'fr' }}>
+            <Elements stripe={getStripe()} options={{ locale: 'fr' }}>
               <CheckoutForm
                 items={items}
                 total={total}

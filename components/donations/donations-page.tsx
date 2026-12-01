@@ -1,7 +1,7 @@
 'use client'
 
-import { loadStripe } from '@stripe/stripe-js'
 import { Elements } from '@stripe/react-stripe-js'
+import { getStripe } from '@/lib/stripe-client'
 import { FileText, Heart } from 'lucide-react'
 import { CLUB } from '@/content/club'
 import { ButtonLink } from '@/components/ui/button'
@@ -9,7 +9,6 @@ import { PageHero } from '@/components/ui/page-hero'
 import { Reveal } from '@/components/ui/reveal'
 import { DonationForm } from './donation-form'
 
-const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!)
 
 const TaxCard = () => (
   <div className="anim-rise mx-auto max-w-md rounded-panel bg-white p-6 text-ink shadow-lift sm:p-8 lg:ml-auto lg:mr-0" style={{ animationDelay: '350ms' }}>
@@ -69,7 +68,7 @@ export const DonationsPage = () => (
         <div className="p-5 sm:p-10">
           <h2 className="font-display text-4xl leading-[0.9] sm:text-5xl">Formulaire de don</h2>
           <p className="mb-8 mt-3 text-sm text-ink-muted">Les champs marqués d&apos;un * sont obligatoires.</p>
-          <Elements stripe={stripePromise} options={{ locale: 'fr' }}>
+          <Elements stripe={getStripe()} options={{ locale: 'fr' }}>
             <DonationForm />
           </Elements>
         </div>
