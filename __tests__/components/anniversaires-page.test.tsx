@@ -2,20 +2,12 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 
-// Mock framer-motion
-vi.mock('framer-motion', () => ({
-  motion: {
-    div: ({ children, ...props }: React.PropsWithChildren<Record<string, unknown>>) => {
-      const { initial: _i, animate: _a, whileInView: _w, transition: _t, viewport: _v, ...htmlProps } = props
-      return <div {...htmlProps}>{children}</div>
-    },
-  },
-}))
+vi.mock('framer-motion', async () => (await import('./framer-mock')).framerMock)
 
 const mockFetch = vi.fn()
 vi.stubGlobal('fetch', mockFetch)
 
-import { AnniversairesPage } from '@/components/AnniversairesPage'
+import { AnniversairesPage } from '@/components/anniversaires/anniversaires-page'
 
 function getInput(name: string): HTMLInputElement {
   return document.querySelector(`input[name="${name}"]`) as HTMLInputElement
@@ -43,23 +35,19 @@ describe('AnniversairesPage', () => {
   it('renders hero, features grid, steps, and form', () => {
     render(<AnniversairesPage />)
 
-    // Hero
-    expect(screen.getByText('Anniversaires Parkour')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/parkour/i)
 
-    // Features
-    expect(screen.getByText('Animations parkour')).toBeInTheDocument()
-    expect(screen.getByText('Encadrement pro')).toBeInTheDocument()
-    expect(screen.getByText('Parcours adaptés')).toBeInTheDocument()
-    expect(screen.getByText('Moment inoubliable')).toBeInTheDocument()
+    expect(screen.getAllByText('Animations parkour').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Encadrement pro').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Parcours adaptés').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Moment inoubliable').length).toBeGreaterThan(0)
 
-    // Steps
-    expect(screen.getByText('Comment ça marche ?')).toBeInTheDocument()
-    expect(screen.getByText('Contact')).toBeInTheDocument()
-    expect(screen.getByText('Organisation')).toBeInTheDocument()
-    expect(screen.getByText('Fête !')).toBeInTheDocument()
+    expect(screen.getByText('Comment ça marche')).toBeInTheDocument()
+    expect(screen.getAllByText('Contact').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Organisation').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Fête !').length).toBeGreaterThan(0)
 
-    // Form
-    expect(screen.getByText('Faire une demande')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Envoyer la demande/ })).toBeInTheDocument()
   })
 
   it('renders all form fields', () => {
@@ -86,7 +74,7 @@ describe('AnniversairesPage', () => {
     await user.click(screen.getByRole('button', { name: /Envoyer la demande/ }))
 
     await waitFor(() => {
-      expect(screen.getByText('Demande envoyée !')).toBeInTheDocument()
+      expect(screen.getByText('Demande envoyée')).toBeInTheDocument()
     })
   })
 

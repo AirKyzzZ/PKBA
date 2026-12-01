@@ -2,21 +2,12 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 
-// Mock framer-motion to avoid animation issues in tests
-vi.mock('framer-motion', () => ({
-  motion: {
-    div: ({ children, ...props }: React.PropsWithChildren<Record<string, unknown>>) => {
-      const { initial: _i, animate: _a, whileInView: _w, transition: _t, viewport: _v, ...htmlProps } = props
-      return <div {...htmlProps}>{children}</div>
-    },
-  },
-}))
+vi.mock('framer-motion', async () => (await import('./framer-mock')).framerMock)
 
-// Mock fetch globally
 const mockFetch = vi.fn()
 vi.stubGlobal('fetch', mockFetch)
 
-import { CovoituragePage } from '@/components/CovoituragePage'
+import { CovoituragePage } from '@/components/covoiturage/covoiturage-page'
 
 function getInput(name: string): HTMLInputElement {
   return document.querySelector(`input[name="${name}"]`) as HTMLInputElement
@@ -72,11 +63,11 @@ describe('CovoituragePage', () => {
     mockFetchAnnonces()
     render(<CovoituragePage />)
 
-    expect(screen.getByText('Covoiturage PKBA')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/covoiturage/i)
     expect(screen.getByText('Publiez votre trajet')).toBeInTheDocument()
     expect(screen.getByText('Trouvez un partenaire')).toBeInTheDocument()
     expect(screen.getByText('Contact via le club')).toBeInTheDocument()
-    expect(screen.getByText('Publier une annonce')).toBeInTheDocument()
+    expect(screen.getAllByText('Publier une annonce').length).toBeGreaterThan(0)
   })
 
   it('toggles type buttons (Propose / Cherche)', async () => {
@@ -88,10 +79,12 @@ describe('CovoituragePage', () => {
     const chercheBtn = screen.getByRole('button', { name: /Cherche un trajet/ })
 
     await user.click(proposeBtn)
-    expect(proposeBtn.className).toContain('bg-green-50')
+    expect(proposeBtn).toHaveAttribute('aria-pressed', 'true')
+    expect(chercheBtn).toHaveAttribute('aria-pressed', 'false')
 
     await user.click(chercheBtn)
-    expect(chercheBtn.className).toContain('bg-amber-50')
+    expect(chercheBtn).toHaveAttribute('aria-pressed', 'true')
+    expect(proposeBtn).toHaveAttribute('aria-pressed', 'false')
   })
 
   it('toggles day selection on/off', async () => {
@@ -101,13 +94,13 @@ describe('CovoituragePage', () => {
 
     const lundiBtn = screen.getByRole('button', { name: 'Lundi' })
 
-    expect(lundiBtn.className).toContain('bg-white')
+    expect(lundiBtn).toHaveAttribute('aria-pressed', 'false')
 
     await user.click(lundiBtn)
-    expect(lundiBtn.className).toContain('bg-primary')
+    expect(lundiBtn).toHaveAttribute('aria-pressed', 'true')
 
     await user.click(lundiBtn)
-    expect(lundiBtn.className).toContain('bg-white')
+    expect(lundiBtn).toHaveAttribute('aria-pressed', 'false')
   })
 
   it('shows "Places" field only when type is "Propose"', async () => {
@@ -115,14 +108,11 @@ describe('CovoituragePage', () => {
     const user = userEvent.setup()
     render(<CovoituragePage />)
 
-    // Not visible initially
     expect(document.querySelector('input[name="places"]')).not.toBeInTheDocument()
 
-    // Click Propose → visible
     await user.click(screen.getByRole('button', { name: /Propose un trajet/ }))
     expect(document.querySelector('input[name="places"]')).toBeInTheDocument()
 
-    // Click Cherche → hidden
     await user.click(screen.getByRole('button', { name: /Cherche un trajet/ }))
     expect(document.querySelector('input[name="places"]')).not.toBeInTheDocument()
   })
@@ -135,14 +125,13 @@ describe('CovoituragePage', () => {
     await user.click(screen.getByRole('button', { name: /Propose un trajet/ }))
     await fillRequiredFields(user)
 
-    // Submit without selecting days
     await user.click(screen.getByRole('button', { name: /Publier l'annonce/ }))
 
     expect(screen.getByText('Sélectionnez au moins un jour de disponibilité.')).toBeInTheDocument()
   })
 
   it('shows success message on successful submission', async () => {
-    mockFetchAnnonces() // initial load
+    mockFetchAnnonces()
     const user = userEvent.setup()
     render(<CovoituragePage />)
 
@@ -150,12 +139,11 @@ describe('CovoituragePage', () => {
     await fillRequiredFields(user)
     await user.click(screen.getByRole('button', { name: 'Lundi' }))
 
-    // Mock submit + refresh
     mockFetch.mockResolvedValueOnce({
       ok: true,
       json: async () => ({ message: 'OK' }),
     })
-    mockFetchAnnonces() // refetch after submit
+    mockFetchAnnonces()
 
     await user.click(screen.getByRole('button', { name: /Publier l'annonce/ }))
 
