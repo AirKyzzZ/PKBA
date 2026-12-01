@@ -44,7 +44,7 @@ type ProductPageProps = {
 
 const BENEFITS = [
   { icon: Shield, title: 'Paiement sécurisé', text: 'Paiement 100% sécurisé avec Stripe' },
-  { icon: Truck, title: 'Livraison rapide', text: 'Livraison en 8-10 jours ouvrés' },
+  { icon: Truck, title: 'Expédition', text: 'Expédition sous 3 à 5 jours ouvrés, en France métropolitaine' },
   { icon: Star, title: 'Qualité garantie', text: 'Produits officiels PKBA de qualité premium' },
 ]
 
@@ -216,7 +216,7 @@ export const ProductPage = ({
             <Truck size={20} className="mt-0.5 shrink-0 text-primary" aria-hidden="true" />
             <div>
               <p className="font-bold">Livraison rapide</p>
-              <p className="text-ink-soft">Livraison en 8-10 jours ouvrés. Frais de livraison: 4.99€</p>
+              <p className="text-ink-soft">Expédition sous 3 à 5 jours ouvrés. Frais de livraison : 4,99 €</p>
             </div>
           </div>
         </div>

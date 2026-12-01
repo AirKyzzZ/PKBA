@@ -275,10 +275,7 @@ export const CheckoutForm = ({ items, total, onSuccess, onError }: CheckoutFormP
                 Un <strong className="text-ink">email de confirmation HTML</strong> avec tous les détails a été envoyé à <strong className="text-ink">{formData.email}</strong>
               </>,
               <>
-                Vos produits seront préparés et expédiés sous <strong className="text-ink">2-3 jours ouvrés</strong>
-              </>,
-              <>
-                Livraison prévue à votre adresse en <strong className="text-ink">8-10 jours ouvrés</strong>
+                Vos produits seront expédiés sous <strong className="text-ink">3 à 5 jours ouvrés</strong>
               </>,
               <>
                 Vous recevrez un <strong className="text-ink">numéro de suivi</strong> dès l&apos;expédition
@@ -329,7 +326,7 @@ export const CheckoutForm = ({ items, total, onSuccess, onError }: CheckoutFormP
               value={formData.firstName}
               onChange={handleInputChange}
               required
-              placeholder="ex: Martin"
+              placeholder="ex: Léa"
             />
           </Field>
           <Field id="checkout-lastName" label="Nom" required>
@@ -341,7 +338,7 @@ export const CheckoutForm = ({ items, total, onSuccess, onError }: CheckoutFormP
               value={formData.lastName}
               onChange={handleInputChange}
               required
-              placeholder="ex: John"
+              placeholder="ex: Martin"
             />
           </Field>
           <Field id="checkout-email" label="Email" required>
@@ -353,7 +350,7 @@ export const CheckoutForm = ({ items, total, onSuccess, onError }: CheckoutFormP
               value={formData.email}
               onChange={handleInputChange}
               required
-              placeholder="ex: martinjohn@gmail.com"
+              placeholder="vous@exemple.fr"
             />
           </Field>
           <Field id="checkout-phone" label="Téléphone" required>

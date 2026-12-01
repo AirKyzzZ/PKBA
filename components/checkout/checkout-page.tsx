@@ -149,7 +149,7 @@ export const CheckoutPage = () => {
           <InfoList
             icon={Truck}
             title="Informations de livraison"
-            lines={['Livraison en 8-10 jours ouvrés', `Frais de livraison: ${formatEuros(shippingCost)} (obligatoire)`, 'Suivi de commande par email', 'Retours acceptés sous 30 jours']}
+            lines={['Expédition sous 3 à 5 jours ouvrés', `Frais de livraison : ${formatEuros(shippingCost)}`, 'Suivi de commande par email', "Droit de rétractation de 14 jours"]}
           />
         </div>
 

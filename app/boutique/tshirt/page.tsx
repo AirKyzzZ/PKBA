@@ -119,7 +119,6 @@ const TshirtPage = () => {
       name={product.name}
       tagline="T-shirt officiel du club PKBA, qualité premium et design exclusif"
       price={product.price}
-      compareAt={{ price: '24.99€', badge: '-20%' }}
       description={product.description}
       features={product.features}
       images={productImages}
@@ -148,7 +147,7 @@ const TshirtPage = () => {
       }
       customization={
         <div className="flex flex-col gap-1.5">
-          <Field id="customization" label="Personnalisation (+5€)" error={customizationError}>
+          <Field id="customization" label="Personnalisation (+5 €)" error={customizationError}>
             <Input
               id="customization"
               type="text"
@@ -176,7 +175,7 @@ const TshirtPage = () => {
       onIncrease={() => setQuantity(quantity + 1)}
       summary={[
         { label: 'Prix unitaire', value: `${product.price.toFixed(2)}€` },
-        ...(customization ? [{ label: 'Personnalisation', value: '+5.00€' }] : []),
+        ...(customization ? [{ label: 'Personnalisation', value: '+5,00 €' }] : []),
         { label: 'Quantité', value: String(quantity) },
       ]}
       total={totalPrice}

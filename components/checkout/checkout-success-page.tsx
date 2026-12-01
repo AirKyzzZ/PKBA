@@ -3,16 +3,16 @@ import { ButtonLink } from '@/components/ui/button'
 
 const DETAILS = [
   { icon: Mail, title: 'Email de confirmation', text: 'Vous recevrez un email de confirmation dans quelques minutes' },
-  { icon: Truck, title: 'Livraison', text: 'Livraison en 8-10 jours ouvrés' },
+  { icon: Truck, title: 'Expédition', text: 'Expédition sous 3 à 5 jours ouvrés' },
   { icon: PackageSearch, title: 'Suivi de commande', text: 'Vous recevrez un email avec le numéro de suivi dès que votre commande sera expédiée.' },
   { icon: LifeBuoy, title: 'Support client', text: 'Pour toute question, contactez-nous à parkourBA33@gmail.com' },
 ]
 
 const NEXT_STEPS = [
   'Vous recevrez un email de confirmation avec les détails de votre commande',
-  'Votre T-shirt sera personnalisé selon vos spécifications',
+  'Les articles personnalisés sont préparés selon vos indications',
   "Vous recevrez un email de suivi dès l'expédition",
-  'Livraison à votre adresse en 8-10 jours ouvrés',
+  'Expédition à votre adresse sous 3 à 5 jours ouvrés',
 ]
 
 export const CheckoutSuccessPage = () => (
@@ -23,7 +23,7 @@ export const CheckoutSuccessPage = () => (
       </span>
       <h1 className="font-display text-5xl leading-[0.9] sm:text-6xl">Commande confirmée !</h1>
       <p className="max-w-xl text-pretty text-ink-soft sm:text-lg">
-        Merci pour votre commande ! Votre T-shirt officiel PKBA sera bientôt entre vos mains.
+        Merci pour votre commande ! Vos articles PKBA seront bientôt entre vos mains.
       </p>
 
       <div className="w-full text-left">

@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { CreditCard, Shield, Star, Truck } from 'lucide-react'
+import { RotateCcw, Shield, Star, Truck } from 'lucide-react'
 import { ButtonLink } from '@/components/ui/button'
 import { PageHero } from '@/components/ui/page-hero'
 import { Reveal, RevealGroup, RevealItem } from '@/components/ui/reveal'
@@ -14,7 +14,6 @@ const PRODUCTS: ShopProduct[] = [
     id: 1,
     name: 'T-shirt officiel PKBA',
     price: 19.99,
-    originalPrice: 24.99,
     image: '/images/mockups/tshirt/front_white.webp',
     description: 'T-shirt officiel du club PKBA, design exclusif haute qualité pour les performances sportives et le confort.',
     features: ['100% coton premium', 'Design exclusif PKBA', 'Haute qualité pour performances sportives', 'Confort optimal'],
@@ -28,11 +27,10 @@ const PRODUCTS: ShopProduct[] = [
     id: 2,
     name: 'Sweat à capuche PKBA',
     price: 49.99,
-    originalPrice: 49.99,
     image: '/images/mockups/hoodie/front-black.webp',
     description:
       'Le sweat à capuche officiel PKBA, parfait pour vos entraînements et vos moments de détente. Confort absolu et style unique pour représenter fièrement votre club.',
-    features: ['Design exclusif PKBA', 'Confort optimal toute saison', '100% coton extérieur', 'Idéal entraînement et quotidien'],
+    features: ['Design exclusif PKBA', 'Confort optimal toute saison', 'Face 100% coton', 'Idéal entraînement et quotidien'],
     colors: ['Noir', 'Blanc'],
     sizes: ['4', '6', '8', '10', '12', 'S', 'M', 'L', 'XL', '2XL', '3XL'],
     customization: false,
@@ -43,7 +41,6 @@ const PRODUCTS: ShopProduct[] = [
     id: 3,
     name: 'Short athlétique PKBA',
     price: 34.99,
-    originalPrice: 34.99,
     image: '/images/mockups/shorts/shorts-front.webp',
     description:
       "Le short officiel PKBA conçu pour la performance. Liberté de mouvement maximale pour vos entraînements de parkour les plus intenses sur le Bassin d'Arcachon.",
@@ -59,8 +56,8 @@ const PRODUCTS: ShopProduct[] = [
 const BENEFITS = [
   { icon: Shield, title: 'Paiement sécurisé', description: 'Stripe - Protection des données' },
   { icon: Star, title: 'Qualité garantie', description: 'Produits officiels PKBA' },
-  { icon: CreditCard, title: 'Retours faciles', description: "30 jours pour changer d'avis" },
-  { icon: Truck, title: 'Livraison rapide', description: '8-10 jours ouvrés' },
+  { icon: RotateCcw, title: 'Droit de rétractation', description: "14 jours pour changer d'avis" },
+  { icon: Truck, title: 'Expédition', description: 'Sous 3 à 5 jours ouvrés' },
 ]
 
 const STEPS = [
@@ -70,7 +67,7 @@ const STEPS = [
 ]
 
 const DELIVERY = [
-  { icon: Truck, text: 'Livraison 3-5 jours ouvrés' },
+  { icon: Truck, text: 'Expédition sous 3 à 5 jours ouvrés' },
   { icon: Shield, text: 'Paiement 100% sécurisé' },
   { icon: Star, text: 'Qualité premium garantie' },
 ]
