@@ -20,7 +20,7 @@ export const HeroStageCard = ({ initialIds, className }: { initialIds: StageId[]
       style={{ animationDelay: '520ms' }}
     >
       <span className="relative h-24 w-28 shrink-0 overflow-hidden rounded-2xl">
-        <Image src="/images/club/img_4919.jpg" alt="" fill sizes="112px" className="object-cover" />
+        <Image src="/images/club/img_4919.webp" alt="" fill sizes="112px" className="object-cover" />
       </span>
       <span className="flex flex-col gap-1">
         <span className="font-display text-2xl leading-none">{stage.badgeLabel}</span>

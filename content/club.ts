@@ -50,14 +50,14 @@ export const CLUB_HISTORY: ClubMilestone[] = [
     date: 'Sept. 2025',
     title: 'Ouverture du club',
     text: 'Le club ouvre ses portes le 16 septembre. Un mois plus tard, une soixantaine d\'adhérents ont déjà rejoint l\'aventure.',
-    image: '/images/club/img_4912.jpg',
+    image: '/images/club/img_4912.webp',
     href: '/actualites/bilan-premier-mois-pkba-60-adherents-septembre-2025',
   },
   {
     date: 'Avril 2026',
     title: 'Notre propre salle',
     text: 'PKBA s\'installe dans un hangar de 200 m² à Gujan-Mestras, notre premier local fixe.',
-    image: '/images/club/img_4970.jpg',
+    image: '/images/club/img_4970.webp',
     href: '/actualites/nouveau-local-gujan-mestras-circuit-national-rennes-pkba',
   },
   {

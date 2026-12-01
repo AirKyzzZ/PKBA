@@ -48,13 +48,13 @@ const ShortsPage = () => {
   }
 
   const productImages = [
-    { id: 'white-front', src: '/images/mockups/shorts/shorts-front.png', alt: 'Short PKBA Blanc - Vue de face', color: 'white' as const },
-    { id: 'white-back', src: '/images/mockups/shorts/shorts-back.png', alt: 'Short PKBA Blanc - Vue de dos', color: 'white' as const },
-    { id: 'white-men-front', src: '/images/mockups/shorts/men-front.png', alt: 'Short PKBA Blanc - Porté homme face', color: 'white' as const },
-    { id: 'white-men-back', src: '/images/mockups/shorts/men-back.png', alt: 'Short PKBA Blanc - Porté homme dos', color: 'white' as const },
-    { id: 'white-women-front', src: '/images/mockups/shorts/women-front.png', alt: 'Short PKBA Blanc - Porté femme face', color: 'white' as const },
-    { id: 'white-women-back', src: '/images/mockups/shorts/women-back.png', alt: 'Short PKBA Blanc - Porté femme dos', color: 'white' as const },
-    { id: 'white-women-side', src: '/images/mockups/shorts/women-side.png', alt: 'Short PKBA Blanc - Porté femme côté', color: 'white' as const }
+    { id: 'white-front', src: '/images/mockups/shorts/shorts-front.webp', alt: 'Short PKBA Blanc - Vue de face', color: 'white' as const },
+    { id: 'white-back', src: '/images/mockups/shorts/shorts-back.webp', alt: 'Short PKBA Blanc - Vue de dos', color: 'white' as const },
+    { id: 'white-men-front', src: '/images/mockups/shorts/men-front.webp', alt: 'Short PKBA Blanc - Porté homme face', color: 'white' as const },
+    { id: 'white-men-back', src: '/images/mockups/shorts/men-back.webp', alt: 'Short PKBA Blanc - Porté homme dos', color: 'white' as const },
+    { id: 'white-women-front', src: '/images/mockups/shorts/women-front.webp', alt: 'Short PKBA Blanc - Porté femme face', color: 'white' as const },
+    { id: 'white-women-back', src: '/images/mockups/shorts/women-back.webp', alt: 'Short PKBA Blanc - Porté femme dos', color: 'white' as const },
+    { id: 'white-women-side', src: '/images/mockups/shorts/women-side.webp', alt: 'Short PKBA Blanc - Porté femme côté', color: 'white' as const }
   ]
 
   const sizeGuide = [

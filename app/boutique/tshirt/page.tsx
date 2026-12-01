@@ -66,16 +66,16 @@ const TshirtPage = () => {
   }
 
   const productImages = [
-    { id: 'white-front', src: '/images/mockups/tshirt/front_white.png', alt: 'T-shirt PKBA Blanc - Vue de face', color: 'white' as const },
-    { id: 'white-back', src: '/images/mockups/tshirt/back_white.png', alt: 'T-shirt PKBA Blanc - Vue de dos', color: 'white' as const },
-    { id: 'white-side', src: '/images/mockups/tshirt/men_side_white.png', alt: 'T-shirt PKBA Blanc - Vue de côté', color: 'white' as const },
-    { id: 'white-detail', src: '/images/mockups/tshirt/front_and_back_white.png', alt: 'T-shirt PKBA Blanc - Vue avant et arrière', color: 'white' as const },
-    { id: 'white-wear', src: '/images/mockups/tshirt/men_front_white.png', alt: 'T-shirt PKBA Blanc - Porté', color: 'white' as const },
-    { id: 'black-front', src: '/images/mockups/tshirt/front_black.png', alt: 'T-shirt PKBA Noir - Vue de face', color: 'black' as const },
-    { id: 'black-back', src: '/images/mockups/tshirt/back_black.png', alt: 'T-shirt PKBA Noir - Vue de dos', color: 'black' as const },
-    { id: 'black-side', src: '/images/mockups/tshirt/men_side_black.png', alt: 'T-shirt PKBA Noir - Vue de côté', color: 'black' as const },
-    { id: 'black-detail', src: '/images/mockups/tshirt/front_and_back_black.png', alt: 'T-shirt PKBA Noir - Vue avant et arrière', color: 'black' as const },
-    { id: 'black-wear', src: '/images/mockups/tshirt/men_front_black.png', alt: 'T-shirt PKBA Noir - Porté', color: 'black' as const }
+    { id: 'white-front', src: '/images/mockups/tshirt/front_white.webp', alt: 'T-shirt PKBA Blanc - Vue de face', color: 'white' as const },
+    { id: 'white-back', src: '/images/mockups/tshirt/back_white.webp', alt: 'T-shirt PKBA Blanc - Vue de dos', color: 'white' as const },
+    { id: 'white-side', src: '/images/mockups/tshirt/men_side_white.webp', alt: 'T-shirt PKBA Blanc - Vue de côté', color: 'white' as const },
+    { id: 'white-detail', src: '/images/mockups/tshirt/front_and_back_white.webp', alt: 'T-shirt PKBA Blanc - Vue avant et arrière', color: 'white' as const },
+    { id: 'white-wear', src: '/images/mockups/tshirt/men_front_white.webp', alt: 'T-shirt PKBA Blanc - Porté', color: 'white' as const },
+    { id: 'black-front', src: '/images/mockups/tshirt/front_black.webp', alt: 'T-shirt PKBA Noir - Vue de face', color: 'black' as const },
+    { id: 'black-back', src: '/images/mockups/tshirt/back_black.webp', alt: 'T-shirt PKBA Noir - Vue de dos', color: 'black' as const },
+    { id: 'black-side', src: '/images/mockups/tshirt/men_side_black.webp', alt: 'T-shirt PKBA Noir - Vue de côté', color: 'black' as const },
+    { id: 'black-detail', src: '/images/mockups/tshirt/front_and_back_black.webp', alt: 'T-shirt PKBA Noir - Vue avant et arrière', color: 'black' as const },
+    { id: 'black-wear', src: '/images/mockups/tshirt/men_front_black.webp', alt: 'T-shirt PKBA Noir - Porté', color: 'black' as const }
   ]
 
   const sizeGuide = [

@@ -81,7 +81,7 @@ export const CoursPrivePage = () => (
       }
       visual={
         <FramedPhoto
-          image="/images/club/img_5048.jpg"
+          image="/images/club/img_5048.webp"
           bubbles={[
             { title: 'Un à un', text: 'Un coach rien que pour vous', className: 'left-0 top-[8%]' },
             { title: 'Environ 1h', text: 'par séance', className: 'right-0 top-[46%]' },

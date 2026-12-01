@@ -42,14 +42,14 @@ export const ClubSection = () => (
 
     <Reveal className="relative pb-16 pl-8 sm:pb-20 sm:pl-16">
       <div className="relative aspect-[4/3] overflow-hidden rounded-card shadow-lift">
-        <Image src="/images/club/img_4970.jpg" alt="Un coach passe une barre dans la salle du club, devant un graffiti" fill sizes="(min-width: 1024px) 45vw, 90vw" className="object-cover" />
+        <Image src="/images/club/img_4970.webp" alt="Un coach passe une barre dans la salle du club, devant un graffiti" fill sizes="(min-width: 1024px) 45vw, 90vw" className="object-cover" />
         <span className="absolute right-3 top-3 flex items-center gap-2 rounded-full bg-white py-1.5 pl-1.5 pr-3 text-xs font-semibold shadow-card">
           <Image src="/images/ffgym-logo.png" alt="" width={48} height={24} className="h-5 w-auto" />
           Club affilié FFGym
         </span>
       </div>
       <div className="absolute bottom-0 left-0 aspect-square w-[42%] overflow-hidden rounded-card border-4 border-white shadow-lift">
-        <Image src="/images/club/img_5047.jpg" alt="Un traceur en plein saut dans la salle" fill sizes="(min-width: 1024px) 20vw, 40vw" className="object-cover object-[60%_30%]" />
+        <Image src="/images/club/img_5047.webp" alt="Un traceur en plein saut dans la salle" fill sizes="(min-width: 1024px) 20vw, 40vw" className="object-cover object-[60%_30%]" />
       </div>
     </Reveal>
   </section>

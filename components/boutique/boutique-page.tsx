@@ -15,7 +15,7 @@ const PRODUCTS: ShopProduct[] = [
     name: 'T-shirt officiel PKBA',
     price: 19.99,
     originalPrice: 24.99,
-    image: '/images/mockups/tshirt/front_white.png',
+    image: '/images/mockups/tshirt/front_white.webp',
     description: 'T-shirt officiel du club PKBA, design exclusif haute qualité pour les performances sportives et le confort.',
     features: ['100% coton premium', 'Design exclusif PKBA', 'Haute qualité pour performances sportives', 'Confort optimal'],
     colors: ['Blanc', 'Noir'],
@@ -29,7 +29,7 @@ const PRODUCTS: ShopProduct[] = [
     name: 'Sweat à capuche PKBA',
     price: 49.99,
     originalPrice: 49.99,
-    image: '/images/mockups/hoodie/front-black.png',
+    image: '/images/mockups/hoodie/front-black.webp',
     description:
       'Le sweat à capuche officiel PKBA, parfait pour vos entraînements et vos moments de détente. Confort absolu et style unique pour représenter fièrement votre club.',
     features: ['Design exclusif PKBA', 'Confort optimal toute saison', '100% coton extérieur', 'Idéal entraînement et quotidien'],
@@ -44,7 +44,7 @@ const PRODUCTS: ShopProduct[] = [
     name: 'Short athlétique PKBA',
     price: 34.99,
     originalPrice: 34.99,
-    image: '/images/mockups/shorts/shorts-front.png',
+    image: '/images/mockups/shorts/shorts-front.webp',
     description:
       "Le short officiel PKBA conçu pour la performance. Liberté de mouvement maximale pour vos entraînements de parkour les plus intenses sur le Bassin d'Arcachon.",
     features: ['Design exclusif PKBA', 'Polyester recyclé écoresponsable', 'Séchage ultra-rapide', 'Parfait pour le parkour'],
@@ -76,9 +76,9 @@ const DELIVERY = [
 ]
 
 const HERO_CARDS = [
-  { src: '/images/mockups/hoodie/front-black.png', className: 'left-0 top-[6%] w-[52%] -rotate-6', delay: 150 },
-  { src: '/images/mockups/shorts/shorts-front.png', className: 'bottom-[2%] right-0 w-[46%] rotate-6', delay: 250 },
-  { src: '/images/mockups/tshirt/front_white.png', className: 'left-[24%] top-[24%] w-[54%] -rotate-1', delay: 350 },
+  { src: '/images/mockups/hoodie/front-black.webp', className: 'left-0 top-[6%] w-[52%] -rotate-6', delay: 150 },
+  { src: '/images/mockups/shorts/shorts-front.webp', className: 'bottom-[2%] right-0 w-[46%] rotate-6', delay: 250 },
+  { src: '/images/mockups/tshirt/front_white.webp', className: 'left-[24%] top-[24%] w-[54%] -rotate-1', delay: 350 },
 ]
 
 const HeroVisual = () => (

@@ -135,10 +135,10 @@ export default function StyleguidePage() {
           <StatTile value={18} suffix=" h" label="par semaine" />
         </div>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <GroupCard image="/images/club/img_4917.jpg" ages="3-5 ans" title="Petits traceurs" text="Éveil, équilibre et premières roulades, en jouant." href="/horaires" />
-          <GroupCard image="/images/club/img_4912.jpg" ages="6-8 ans" title="Loisirs enfants" text="Sauts, passements et coordination, 1 h par semaine." href="/horaires" />
-          <GroupCard image="/images/club/img_5065.jpg" ages="8 ans et +" title="Loisirs" text="Barres, murs et blocs, pour progresser à son rythme." href="/horaires" />
-          <GroupCard image="/images/club/img_5078.jpg" ages="Sélection" title="Compétition" text="2 à 3 séances par semaine, jusqu'au championnat de France." href="/horaires" />
+          <GroupCard image="/images/club/img_4917.webp" ages="3-5 ans" title="Petits traceurs" text="Éveil, équilibre et premières roulades, en jouant." href="/horaires" />
+          <GroupCard image="/images/club/img_4912.webp" ages="6-8 ans" title="Loisirs enfants" text="Sauts, passements et coordination, 1 h par semaine." href="/horaires" />
+          <GroupCard image="/images/club/img_5065.webp" ages="8 ans et +" title="Loisirs" text="Barres, murs et blocs, pour progresser à son rythme." href="/horaires" />
+          <GroupCard image="/images/club/img_5078.webp" ages="Sélection" title="Compétition" text="2 à 3 séances par semaine, jusqu'au championnat de France." href="/horaires" />
         </div>
         <div className="mt-8 grid gap-4 lg:grid-cols-2">
           {events.map((event) => (

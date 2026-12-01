@@ -48,19 +48,19 @@ const HoodiePage = () => {
   }
 
   const productImages = [
-    { id: 'black-front', src: '/images/mockups/hoodie/front-black.png', alt: 'Hoodie PKBA Noir - Vue de face', color: 'black' as const },
-    { id: 'black-back', src: '/images/mockups/hoodie/back-black.png', alt: 'Hoodie PKBA Noir - Vue de dos', color: 'black' as const },
-    { id: 'black-men-front', src: '/images/mockups/hoodie/men-front-black.png', alt: 'Hoodie PKBA Noir - Porté homme face', color: 'black' as const },
-    { id: 'black-men-back', src: '/images/mockups/hoodie/men-back-black.png', alt: 'Hoodie PKBA Noir - Porté homme dos', color: 'black' as const },
-    { id: 'black-women-front', src: '/images/mockups/hoodie/women-black-front.png', alt: 'Hoodie PKBA Noir - Porté femme face', color: 'black' as const },
-    { id: 'black-women-back', src: '/images/mockups/hoodie/women-black-back.png', alt: 'Hoodie PKBA Noir - Porté femme dos', color: 'black' as const },
+    { id: 'black-front', src: '/images/mockups/hoodie/front-black.webp', alt: 'Hoodie PKBA Noir - Vue de face', color: 'black' as const },
+    { id: 'black-back', src: '/images/mockups/hoodie/back-black.webp', alt: 'Hoodie PKBA Noir - Vue de dos', color: 'black' as const },
+    { id: 'black-men-front', src: '/images/mockups/hoodie/men-front-black.webp', alt: 'Hoodie PKBA Noir - Porté homme face', color: 'black' as const },
+    { id: 'black-men-back', src: '/images/mockups/hoodie/men-back-black.webp', alt: 'Hoodie PKBA Noir - Porté homme dos', color: 'black' as const },
+    { id: 'black-women-front', src: '/images/mockups/hoodie/women-black-front.webp', alt: 'Hoodie PKBA Noir - Porté femme face', color: 'black' as const },
+    { id: 'black-women-back', src: '/images/mockups/hoodie/women-black-back.webp', alt: 'Hoodie PKBA Noir - Porté femme dos', color: 'black' as const },
     
-    { id: 'white-front', src: '/images/mockups/hoodie/white-front.png', alt: 'Hoodie PKBA Blanc - Vue de face', color: 'white' as const },
-    { id: 'white-back', src: '/images/mockups/hoodie/white-back.png', alt: 'Hoodie PKBA Blanc - Vue de dos', color: 'white' as const },
-    { id: 'white-men-front', src: '/images/mockups/hoodie/men-front-white.png', alt: 'Hoodie PKBA Blanc - Porté homme face', color: 'white' as const },
-    { id: 'white-men-back', src: '/images/mockups/hoodie/men-back-white.png', alt: 'Hoodie PKBA Blanc - Porté homme dos', color: 'white' as const },
-    { id: 'white-women-front', src: '/images/mockups/hoodie/women-white-front.png', alt: 'Hoodie PKBA Blanc - Porté femme face', color: 'white' as const },
-    { id: 'white-women-back', src: '/images/mockups/hoodie/women-white-back.png', alt: 'Hoodie PKBA Blanc - Porté femme dos', color: 'white' as const }
+    { id: 'white-front', src: '/images/mockups/hoodie/white-front.webp', alt: 'Hoodie PKBA Blanc - Vue de face', color: 'white' as const },
+    { id: 'white-back', src: '/images/mockups/hoodie/white-back.webp', alt: 'Hoodie PKBA Blanc - Vue de dos', color: 'white' as const },
+    { id: 'white-men-front', src: '/images/mockups/hoodie/men-front-white.webp', alt: 'Hoodie PKBA Blanc - Porté homme face', color: 'white' as const },
+    { id: 'white-men-back', src: '/images/mockups/hoodie/men-back-white.webp', alt: 'Hoodie PKBA Blanc - Porté homme dos', color: 'white' as const },
+    { id: 'white-women-front', src: '/images/mockups/hoodie/women-white-front.webp', alt: 'Hoodie PKBA Blanc - Porté femme face', color: 'white' as const },
+    { id: 'white-women-back', src: '/images/mockups/hoodie/women-white-back.webp', alt: 'Hoodie PKBA Blanc - Porté femme dos', color: 'white' as const }
   ]
 
   const sizeGuide = [

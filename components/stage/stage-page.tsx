@@ -31,7 +31,7 @@ const formulesFor = (stage: StageConfig): FormuleCardData[] => [
     id: 'formule1',
     name: 'Journée',
     hours: formatHours(FORMULES[1].time),
-    image: '/images/club/img_5124.jpg',
+    image: '/images/club/img_5124.webp',
     features: [`Licenciés ou initiés, dès ${FORMULES[1].minAge} ans`, '20 places par jour', 'Pique-nique à apporter, goûter offert'],
     price: `${FORMULES[1].pricePerDay} € / jour`,
     priceNote: stage.weekDiscount ? `${FORMULES[1].priceWeek} € la semaine complète, du lundi au vendredi` : undefined,
@@ -42,7 +42,7 @@ const formulesFor = (stage: StageConfig): FormuleCardData[] => [
     id: 'formule2',
     name: 'Découverte',
     hours: formatHours(FORMULES[2].time),
-    image: '/images/club/img_4917.jpg',
+    image: '/images/club/img_4917.webp',
     features: [
       `Débutants non licenciés, dès ${FORMULES[2].minAge} ans`,
       `Une séance courte de ${formatDuration(FORMULES[2].time)}`,

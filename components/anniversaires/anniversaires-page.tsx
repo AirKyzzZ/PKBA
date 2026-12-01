@@ -63,7 +63,7 @@ export const AnniversairesPage = () => {
             </ButtonLink>
           </>
         }
-        visual={<FramedPhoto image="/images/club/img_5064.jpg" />}
+        visual={<FramedPhoto image="/images/club/img_5064.webp" />}
       />
 
       <section className="mx-auto max-w-[84rem] px-4 py-16 sm:px-8 lg:py-24">

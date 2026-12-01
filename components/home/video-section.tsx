@@ -25,7 +25,7 @@ export const VideoSection = () => {
             />
           ) : (
             <button type="button" onClick={() => setPlaying(true)} className="group absolute inset-0" aria-label="Lire le reportage France 3">
-              <Image src="/images/club/img_4915.jpg" alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 [transition-timing-function:var(--ease-out)] group-hover:scale-[1.03]" />
+              <Image src="/images/club/img_4915.webp" alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 [transition-timing-function:var(--ease-out)] group-hover:scale-[1.03]" />
               <span className="press absolute left-1/2 top-1/2 grid h-20 w-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-primary shadow-lift group-hover:bg-primary group-hover:text-white">
                 <Play size={28} fill="currentColor" aria-hidden="true" />
               </span>

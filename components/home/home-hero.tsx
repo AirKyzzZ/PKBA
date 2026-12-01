@@ -7,7 +7,7 @@ export const HomeHero = ({ stageIds }: { stageIds: StageId[] }) => (
   <section className="px-3 pt-3 sm:px-5 sm:pt-5">
     <div className="relative isolate mx-auto flex min-h-[44rem] max-w-[88rem] flex-col justify-end overflow-hidden rounded-panel bg-primary-night px-4 pb-4 pt-28 sm:h-[min(100svh-2.5rem,58rem)] sm:px-6 sm:pb-6">
       <Image
-        src="/images/club/img_4970.jpg"
+        src="/images/club/img_4970.webp"
         alt=""
         fill
         priority

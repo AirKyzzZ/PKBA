@@ -70,7 +70,7 @@ export const PrivatisationPage = () => {
         }
         visual={
           <FramedPhoto
-            image="/images/club/img_4970.jpg"
+            image="/images/club/img_4970.webp"
             bubbles={[
               { title: '20 €', text: 'par personne', className: 'left-0 top-[8%]' },
               { title: '2h', text: 'Session privée', className: 'right-0 top-[46%]' },
