@@ -1,4 +1,4 @@
-import { PreinscriptionPage } from '@/components/PreinscriptionPage'
+import { PreinscriptionPage } from '@/components/inscription/preinscription-page'
 import { Metadata } from 'next'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
