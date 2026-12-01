@@ -1,4 +1,4 @@
-import BoutiquePage from '@/components/BoutiquePage'
+import { BoutiquePage } from '@/components/boutique/boutique-page'
 import type { Metadata } from 'next'
 import StructuredData from '@/components/StructuredData'
 
