@@ -141,8 +141,8 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
             {
               '@type': 'OpeningHoursSpecification',
               dayOfWeek: ['Saturday'],
-              opens: '09:00',
-              closes: '17:00',
+              opens: '10:00',
+              closes: '16:00',
             },
           ],
           priceRange: '€€',

@@ -82,18 +82,13 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'your-google-verification-code-here',
-    yandex: 'your-yandex-verification-code-here',
-    yahoo: 'your-yahoo-verification-code-here',
-  },
   other: {
     'mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-status-bar-style': 'default',
     'apple-mobile-web-app-title': 'PKBA',
     'application-name': 'PKBA',
-    'msapplication-TileColor': '#0ea5e9',
+    'msapplication-TileColor': '#006AFF',
     'msapplication-config': '/browserconfig.xml',
   },
 }
