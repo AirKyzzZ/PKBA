@@ -29,7 +29,7 @@ export const HomeHero = ({ stageIds }: { stageIds: StageId[] }) => (
         Parkour
       </p>
       <p
-        className="anim-rise absolute left-5 top-[calc(7.5rem+21vw)] text-sm font-semibold text-white sm:left-12 sm:top-[calc(9rem+21vw)] sm:text-lg lg:top-[min(calc(9rem+21vw),28.5rem)]"
+        className="anim-rise absolute inset-x-0 top-[calc(7.75rem+21vw)] text-center text-lg font-semibold text-white sm:top-[calc(9.5rem+21vw)] sm:text-2xl lg:top-[min(calc(9.5rem+21vw),29rem)] lg:text-3xl"
         style={{ animationDelay: '250ms' }}
       >
         Bassin d&apos;Arcachon
