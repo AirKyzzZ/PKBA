@@ -352,7 +352,7 @@ export const StageForm = ({ stageIds, onSuccess }: StageFormProps) => {
                         onClick={() => toggleWeek(weekDates)}
                         className={cn(
                           'press rounded-full px-3 py-1.5 text-xs font-semibold',
-                          fullWeek ? 'bg-primary text-white' : 'bg-sky-50 text-primary hover:bg-sky-100',
+                          fullWeek ? 'bg-primary text-white' : 'bg-sky-50 text-primary-deep hover:bg-sky-100',
                         )}
                       >
                         {fullWeek ? `Semaine complète, ${FORMULES[1].priceWeek} €` : `Toute la semaine, ${FORMULES[1].priceWeek} €`}

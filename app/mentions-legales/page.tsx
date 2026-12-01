@@ -1,9 +1,7 @@
+import { seoFor } from '@/lib/seo'
 import { LegalPage, type LegalSection } from '@/components/legal/legal-page'
 
-export const metadata = {
-  title: 'Mentions Légales - PKBA',
-  description: 'Mentions légales du site PKBA - Parkour Bassin d\'Arcachon.',
-}
+export const metadata = seoFor('mentions')
 
 const sections: LegalSection[] = [
   {

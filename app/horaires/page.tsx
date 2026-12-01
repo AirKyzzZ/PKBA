@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import { seoFor } from '@/lib/seo'
 import { AgeTabs } from '@/components/horaires/age-tabs'
 import { FullWeek } from '@/components/horaires/full-week'
 import { HeroVisual } from '@/components/horaires/hero-visual'
@@ -10,17 +10,7 @@ import { SEASON_LABEL, SEASON_START, WEEKLY_SCHEDULE, getCoaches } from '@/conte
 import { SEASON_TARIFS } from '@/content/tarifs'
 import { formatLongDate } from '@/lib/format'
 
-export const metadata: Metadata = {
-  title: "Horaires et Tarifs | PKBA - Parkour Bassin d'Arcachon",
-  description:
-    "Horaires d'entraînement et tarifs du club PKBA à Gujan-Mestras. Groupes loisirs dès 3 ans, groupes compétition, licence et assurance comprises.",
-  keywords: "horaires parkour, tarifs PKBA, entraînement parkour, groupes loisirs, groupes compétition, inscription parkour, Bassin d'Arcachon",
-  alternates: { canonical: '/horaires/' },
-  openGraph: {
-    title: "Horaires et Tarifs | PKBA - Parkour Bassin d'Arcachon",
-    description: "Horaires d'entraînement et tarifs du club PKBA. Groupes loisirs dès 3 ans et groupes compétition.",
-  },
-}
+export const metadata = seoFor('horaires')
 
 const joinNames = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}` : names[0])
 

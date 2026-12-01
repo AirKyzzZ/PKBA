@@ -127,7 +127,7 @@ export const PlanningPage = () => {
                         <DateBlock iso={event.startDate} dark={event.type !== 'stage'} />
                         <div className="flex min-w-0 flex-1 flex-col gap-2">
                           <div className="flex flex-wrap items-center gap-2">
-                            <span className="rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-primary">{eventTypeConfig[event.type].label}</span>
+                            <span className="rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-primary-deep">{eventTypeConfig[event.type].label}</span>
                           </div>
                           <h3 className="text-lg font-bold leading-snug">{event.title}</h3>
                           <p className="text-pretty text-sm leading-relaxed text-ink-soft">{event.description}</p>

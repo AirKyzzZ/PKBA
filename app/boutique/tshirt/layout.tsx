@@ -1,12 +1,12 @@
-import type { Metadata } from 'next'
+import { ogImage, pageMetadata } from '@/lib/seo'
 import type { ReactNode } from 'react'
 
-export const metadata: Metadata = {
-  title: "T-shirt officiel PKBA | Boutique PKBA",
-  description: "T-shirt officiel du club PKBA, design exclusif haute qualité pour les performances sportives et le confort. Personnalisable avec le nom de l'athlète.",
-  alternates: { canonical: '/boutique/tshirt/' },
-  openGraph: { title: "T-shirt officiel PKBA | Boutique PKBA", description: "T-shirt officiel du club PKBA, design exclusif haute qualité pour les performances sportives et le confort. Personnalisable avec le nom de l'athlète.", images: ['/images/mockups/tshirt/front_white.png'] },
-}
+export const metadata = pageMetadata({
+  path: '/boutique/tshirt/',
+  title: 'T-shirt officiel personnalisable',
+  description: "T-shirt officiel du club PKBA, design exclusif et confortable, personnalisable avec le nom de l'athlète.",
+  image: ogImage('tshirt'),
+})
 
 export default function Layout({ children }: { children: ReactNode }) {
   return children

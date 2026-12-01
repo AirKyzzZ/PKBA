@@ -9,7 +9,7 @@ export const formatArticleDate = (date: string) =>
 
 const Meta = ({ article, className }: { article: Article; className?: string }) => (
   <div className={cn('flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-ink-muted', className)}>
-    <span className="rounded-full bg-sky-100 px-2.5 py-1 font-semibold capitalize text-primary">{article.category}</span>
+    <span className="rounded-full bg-sky-100 px-2.5 py-1 font-semibold capitalize text-primary-deep">{article.category}</span>
     <time dateTime={article.date}>{formatArticleDate(article.date)}</time>
     <span aria-hidden="true">·</span>
     <span>{article.readTime}</span>

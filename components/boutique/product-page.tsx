@@ -51,7 +51,7 @@ const BENEFITS = [
 const OptionGroup = ({ title, aside, children }: { title: string; aside?: ReactNode; children: ReactNode }) => (
   <div role="group" aria-label={title} className="flex flex-col gap-3">
     <div className="flex items-baseline justify-between gap-3">
-      <h3 className="text-sm font-bold">{title}</h3>
+      <p className="text-sm font-bold">{title}</p>
       {aside}
     </div>
     {children}

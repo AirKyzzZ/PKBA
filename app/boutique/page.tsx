@@ -1,21 +1,8 @@
+import { seoFor } from '@/lib/seo'
 import { BoutiquePage } from '@/components/boutique/boutique-page'
-import type { Metadata } from 'next'
 import StructuredData from '@/components/StructuredData'
 
-export const metadata: Metadata = {
-  title: 'Boutique PKBA - Collection Officielle | Parkour Bassin d\'Arcachon',
-  description: 'Découvrez notre collection officielle PKBA : T-shirts personnalisables, sweats à capuche et shorts athlétiques. Paiement sécurisé Stripe. Livraison rapide en France.',
-  keywords: 't-shirt PKBA, hoodie PKBA, short PKBA, vêtements parkour, boutique officielle, merchandising PKBA, t-shirt personnalisé, parkour Bassin d\'Arcachon',
-  openGraph: {
-    title: 'Boutique PKBA - Collection Officielle | Parkour Bassin d\'Arcachon',
-    description: 'Collection officielle PKBA : T-shirts personnalisables, sweats à capuche et shorts athlétiques. Paiement sécurisé.',
-    url: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/boutique`,
-    images: ['/images/og-card.jpg'],
-  },
-  alternates: {
-    canonical: '/boutique',
-  },
-}
+export const metadata = seoFor('boutique')
 
 export default function Boutique() {
   return (

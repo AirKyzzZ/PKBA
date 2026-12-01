@@ -19,7 +19,7 @@ export const EventCard = ({ event }: { event: ClubEvent }) => {
         <span className="text-xs">{start.month}</span>
       </div>
       <div className="flex min-w-0 flex-col gap-1.5">
-        <span className="self-start rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-primary">
+        <span className="self-start rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-primary-deep">
           {eventTypeConfig[event.type].label}
         </span>
         <h3 className="text-base font-bold leading-snug">{event.title}</h3>

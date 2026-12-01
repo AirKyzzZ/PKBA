@@ -54,7 +54,7 @@ export const SeasonPrices = () => {
         <details className="group mt-4 rounded-card bg-white p-5 shadow-card sm:px-7">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
             Ce qui est compris dans chaque tarif
-            <span aria-hidden="true" className="grid h-8 w-8 place-items-center rounded-full bg-sky-100 text-primary transition-transform duration-200 group-open:rotate-45">
+            <span aria-hidden="true" className="grid h-8 w-8 place-items-center rounded-full bg-sky-100 text-primary-deep transition-transform duration-200 group-open:rotate-45">
               +
             </span>
           </summary>

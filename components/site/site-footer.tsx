@@ -115,7 +115,7 @@ export const SiteFooter = () => (
       <div className="mt-12 flex flex-col gap-5 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
           <span className="rounded-lg bg-white p-1.5">
-            <Image src="/images/ffgym-logo.png" alt="Club affilié à la Fédération Française de Gymnastique" width={72} height={36} className="h-8 w-auto" />
+            <Image src="/images/ffgym-logo.png" alt="Club affilié à la Fédération Française de Gymnastique" width={288} height={143} className="h-8 w-auto" />
           </span>
           <p className="text-xs text-white/60">
             © {new Date().getFullYear()} PKBA, Parkour Bassin d&apos;Arcachon. Site par{' '}

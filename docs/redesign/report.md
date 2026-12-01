@@ -43,6 +43,14 @@ CLS à 0 partout. Avant les correctifs perf, l'accueil était à 43. Le 79 des d
 
 Régression : 31 routes en 200 (sitemap + AG, paiement, styleguide), un seul h1 par page, JSON-LD présent, aucune erreur console, redirections 308 vers le slash final. `tsc`, lint et 213 tests verts, `next build` OK.
 
+## SEO, GEO et partage (01/12)
+
+- Canonicals corrigés : 9 pages déclaraient `/` comme canonical (héritage du layout), les autres pointaient vers l'URL sans slash final. Titres, descriptions, canonicals et Open Graph centralisés dans `content/seo.ts` et `lib/seo.ts`, descriptions coupées proprement à 160 caractères.
+- Cartes Open Graph 1200 x 630 pour chaque page et chaque article, générées par `node scripts/og/generate.mjs` (polices et photos du site, sortie dans `public/images/og/`). À relancer après un nouvel article.
+- `/llms.txt` généré depuis les contenus (infos pratiques, planning, tarifs, stages, événements, pages, actualités) pour les modèles d'IA, robots qui autorisent explicitement GPTBot, ClaudeBot, PerplexityBot, Google-Extended et les autres.
+- JSON-LD du club en `SportsClub` avec le médaillon bleu en logo, favicon, icônes et manifest aux couleurs du site.
+- Lighthouse mobile après ce passage : accessibilité 100 et SEO 100 sur les 10 pages mesurées, perf 88 à 98.
+
 ## Tests de bout en bout (01/12, serveur local, clés de `.env.local`)
 
 | Parcours | Résultat |

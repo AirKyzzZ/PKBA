@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { ogImage, pageMetadata } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { articles, getArticleBySlug } from '@/content/articles'
 import StructuredData from '@/components/StructuredData'
@@ -14,44 +15,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = getArticleBySlug(params.slug)
   if (!article) return {}
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
-  const canonicalUrl = `${baseUrl}/actualites/${article.slug}`
-  const title = `${article.title} | Actualités PKBA`
-  const description = article.excerpt
-
+  const base = pageMetadata({
+    path: `/actualites/${article.slug}/`,
+    title: article.title,
+    description: article.excerpt,
+    image: ogImage(`article-${article.slug}`),
+    imageAlt: article.title,
+    type: 'article',
+  })
   return {
-    title,
-    description,
-    alternates: { canonical: canonicalUrl },
-    keywords: [
-      'PKBA',
-      'Parkour Bassin d\'Arcachon',
-      'Actualités PKBA',
-      'Club Parkour',
-      article.category,
-    ],
-    openGraph: {
-      title,
-      description,
-      type: 'article',
-      url: canonicalUrl,
-      publishedTime: new Date(article.date).toISOString(),
-      authors: [article.author],
-      images: [
-        {
-          url: article.image,
-          width: 1200,
-          height: 630,
-          alt: article.title,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title,
-      description,
-      images: [article.image],
-    },
+    ...base,
+    openGraph: { ...base.openGraph, type: 'article', publishedTime: new Date(article.date).toISOString(), authors: [article.author] },
   }
 }
 

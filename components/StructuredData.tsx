@@ -50,8 +50,8 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
           alternateName: ['PKBA', 'Parkour Bassin d\'Arcachon', 'Club Parkour Arcachon', 'Club Parkour La Teste'],
           description: 'Club de parkour associatif au Bassin d\'Arcachon. Encadrement diplômé, progression et sécurité. Cours, événements et compétitions de parkour.',
           url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
-          logo: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/full_white.png`,
-          image: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/text_white.png`,
+          logo: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/pkba-medaillon.png`,
+          image: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/og/home.jpg`,
           address: {
             '@type': 'PostalAddress',
             streetAddress: 'Bassin d\'Arcachon',
@@ -106,7 +106,7 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
       case 'localSportsOrganization':
         return {
           '@context': 'https://schema.org',
-          '@type': 'LocalBusiness',
+          '@type': 'SportsClub',
           '@id': `${process.env.NEXT_PUBLIC_SITE_URL}/#organization`,
           name: 'PKBA - Parkour Bassin d\'Arcachon',
           alternateName: ['PKBA', 'Parkour Bassin d\'Arcachon', 'Club Parkour Arcachon', 'Club Parkour La Teste'],
@@ -114,8 +114,8 @@ export default function StructuredData({ type, data }: StructuredDataProps) {
           url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
           telephone: '+33 6 60 14 71 44',
           email: 'parkourBA33@gmail.com',
-          logo: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/full_white.png`,
-          image: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/text_white.png`,
+          logo: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/pkba-medaillon.png`,
+          image: `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/images/og/home.jpg`,
           hasMap: 'https://share.google/UrLrtmfeh45d819kt',
           sameAs: SAME_AS,
           address: {

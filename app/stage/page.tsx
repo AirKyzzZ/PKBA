@@ -1,5 +1,5 @@
 import { StagePage } from '@/components/stage/stage-page'
-import { Metadata } from 'next'
+import { ogImage, pageMetadata } from '@/lib/seo'
 import { getUpcomingStages, FORMULES } from '@/content/stages'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://pkba.vertiflow.fr'
@@ -16,28 +16,12 @@ const description = hasStage
   ? `Inscrivez-vous aux stages de parkour du PKBA. ${periods}. Deux formules au choix : journée complète (${FORMULES[1].time}, ${FORMULES[1].pricePerDay}€/jour) ou séance découverte (${FORMULES[2].time}${upcoming[0]?.formule2Price != null ? `, ${upcoming[0].formule2Price}€` : ''}). À partir de 6 ans, à Gujan-Mestras.`
   : "Le club PKBA organise des stages de parkour pendant les vacances scolaires à Gujan-Mestras, à partir de 6 ans. Les dates du prochain stage seront annoncées prochainement."
 
-export const metadata: Metadata = {
-  title,
+export const metadata = pageMetadata({
+  path: '/stage/',
+  title: title.replace(' | PKBA Bassin d\'Arcachon', ''),
   description,
-  keywords:
-    "stage parkour, stage vacances scolaires, parkour Arcachon, parkour Gujan-Mestras, activité vacances enfants, stage parkour Bassin d'Arcachon",
-  openGraph: {
-    title,
-    description,
-    url: `${siteUrl}/stage`,
-    siteName: "PKBA - Club de Parkour Bassin d'Arcachon",
-    type: 'website',
-    locale: 'fr_FR',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title,
-    description,
-  },
-  alternates: {
-    canonical: '/stage',
-  },
-}
+  image: ogImage('stage'),
+})
 
 export default function Stage() {
   return (

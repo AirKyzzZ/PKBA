@@ -1,3 +1,4 @@
+import { seoFor } from '@/lib/seo'
 import { ClubSection } from '@/components/home/club-section'
 import { EventsStrip } from '@/components/home/events-strip'
 import { GroupsSection } from '@/components/home/groups-section'
@@ -8,6 +9,8 @@ import { TarifsSection } from '@/components/home/tarifs-section'
 import { VideoSection } from '@/components/home/video-section'
 import { getUpcomingEvents } from '@/content/events'
 import { getUpcomingStages } from '@/content/stages'
+
+export const metadata = seoFor('home')
 
 export default function Home() {
   const stageIds = getUpcomingStages().map((stage) => stage.id)

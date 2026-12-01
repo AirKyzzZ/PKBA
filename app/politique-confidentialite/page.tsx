@@ -1,9 +1,7 @@
+import { seoFor } from '@/lib/seo'
 import { LegalPage, type LegalSection } from '@/components/legal/legal-page'
 
-export const metadata = {
-  title: 'Politique de Confidentialité - PKBA',
-  description: 'Politique de confidentialité et protection des données personnelles - PKBA.',
-}
+export const metadata = seoFor('confidentialite')
 
 const sections: LegalSection[] = [
   {
