@@ -43,14 +43,19 @@ CLS à 0 partout. Avant les correctifs perf, l'accueil était à 43. Le 79 des d
 
 Régression : 31 routes en 200 (sitemap + AG, paiement, styleguide), un seul h1 par page, JSON-LD présent, aucune erreur console, redirections 308 vers le slash final. `tsc`, lint et 213 tests verts, `next build` OK.
 
-## Non vérifié
+## Tests de bout en bout (01/12, serveur local, clés de `.env.local`)
 
-Aucun formulaire ni paiement n'a été soumis (écrans de succès non testés en vrai). Le champ carte Stripe et la carte Google Maps s'affichent vides en navigateur headless.
+| Parcours | Résultat |
+|---|---|
+| Préinscription | 200, ligne Airtable créée, mails famille et club délivrés (Resend) |
+| Stage (signature, responsable légal) | 200, ligne Airtable créée, mails famille et club délivrés |
+| Covoiturage | 200, annonce créée dans Airtable |
+| Boutique, panier, paiement Stripe test 4242 | paiement confirmé, commande Formspree 200, mail de confirmation délivré |
+| Don Stripe test 1 € | paiement confirmé, message de succès |
+| Anniversaires, privatisation, contact | écran de succès OK, payload Formspree identique à l'ancien (envoi intercepté) |
 
-## Décisions en attente
+Les lignes de test (`TESTCLAUDE`) ont été supprimées d'Airtable. `NEXT_PUBLIC_FORMSPREE_CONTACT_FORM_ID` et les clés EmailJS ne sont pas dans `.env.local` (noms inchangés par rapport à `main`), d'où l'interception pour ces trois formulaires et le reçu de don non transmis en local. Le formulaire AG est fermé, seul l'état « réponses closes » a été vu.
 
-1. Supprimer les anciens composants devenus inutiles (`Header`, `Footer`, `Hero`, `StagePage`, `ContactPage`, etc.), les JPEG des photos du club remplacés par les WebP, et `hero-dune.webp` (droits inconnus, plus utilisé).
-2. Boutique, textes incohérents laissés tels quels : délais de livraison (3-5 vs 8-10 jours), retours 30 jours même sur T-shirt personnalisé, page de succès qui parle toujours du T-shirt, composition du hoodie, prix barré 24,99 € et -20 % codés en dur, 5 étoiles affichées sans avis réels.
-3. Horaires réels du samedi à confirmer (la page contact dit 10 h à 16 h).
-4. Vérifier que `NEXT_PUBLIC_SITE_NAME` est défini sur l'hébergeur (sinon le nom du club manque dans les pages légales).
-5. Hero de l'accueil : un enfant reconnaissable en arrière-plan sur desktop, recadrer si pas d'autorisation.
+## Décisions prises le 01/12
+
+Anciens composants, JPEG remplacés et `hero-dune.webp` supprimés. Textes de la boutique alignés sur les CGV (expédition sous 3 à 5 jours ouvrés, rétractation 14 jours), faux prix barré et étoiles retirés. Horaires du samedi confirmés (10 h à 16 h). L'enfant en arrière-plan du hero reste.

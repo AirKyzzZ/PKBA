@@ -448,7 +448,9 @@ export const StageForm = ({ stageIds, onSuccess }: StageFormProps) => {
           </Field>
         </div>
         <div className="grid gap-2">
-          <p className="text-sm font-semibold">Type d&apos;adhésion</p>
+          <p className="text-sm font-semibold">
+            Type d&apos;adhésion <span aria-hidden="true">*</span>
+          </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             {ADHESION_TYPES.map((type) => (
               <Checkbox
