@@ -1,4 +1,4 @@
-import ActualitesPage from '@/components/ActualitesPage'
+import { ActualitesPage } from '@/components/actualites/actualites-page'
 
 export const metadata = {
   title: 'Actualités PKBA | Club de Parkour Bassin d\'Arcachon',
