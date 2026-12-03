@@ -3,7 +3,7 @@
 /**
  * Backend Services Test Script for PKBA
  * 
- * This script helps you test your EmailJS, Formspree, and Stripe configurations
+ * This script helps you test your Formspree and Stripe configurations
  * Run with: node scripts/test-backend.js
  */
 
@@ -34,25 +34,8 @@ envContent.split('\n').forEach(line => {
 
 console.log('📋 Environment Variables Check:\n');
 
-// Check EmailJS variables (Donations only)
-console.log('📧 EmailJS Configuration (Donations):');
-const emailjsVars = [
-  'NEXT_PUBLIC_EMAILJS_SERVICE_ID',
-  'NEXT_PUBLIC_EMAILJS_TEMPLATE_ID', 
-  'NEXT_PUBLIC_EMAILJS_PUBLIC_KEY'
-];
-
-emailjsVars.forEach(varName => {
-  const value = envVars[varName];
-  if (value && value !== 'your_service_id_here' && !value.includes('your_')) {
-    console.log(`  ✅ ${varName}: ${value.substring(0, 10)}...`);
-  } else {
-    console.log(`  ❌ ${varName}: Not configured`);
-  }
-});
-
 // Check Formspree variables
-console.log('\n📝 Formspree Configuration:');
+console.log('📝 Formspree Configuration:');
 const formspreeVars = [
   'NEXT_PUBLIC_FORMSPREE_CONTACT_FORM_ID',
   'NEXT_PUBLIC_FORMSPREE_REGISTRATION_FORM_ID',
@@ -91,19 +74,13 @@ stripeVars.forEach(varName => {
 
 console.log('\n🧪 Testing Instructions:\n');
 
-console.log('1. EmailJS Test:');
-console.log('   - Go to /donations page');
-console.log('   - Fill out donation form');
-console.log('   - Submit with test payment');
-console.log('   - Check your email for receipt\n');
-
-console.log('2. Formspree Test:');
+console.log('1. Formspree Test:');
 console.log('   - Go to /contact page');
 console.log('   - Fill out contact form');
 console.log('   - Submit form');
 console.log('   - Check Formspree dashboard\n');
 
-console.log('3. Stripe Test:');
+console.log('2. Stripe Test:');
 console.log('   - Go to /boutique page');
 console.log('   - Add items to cart');
 console.log('   - Proceed to checkout');
