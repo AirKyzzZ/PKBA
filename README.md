@@ -48,14 +48,14 @@ L'accent est mis sur l'encadrement diplômé, la progression et la sécurité à
 - **Pages clés**
   - Accueil, Actualités, Inscription, Contact, Mentions légales, CGV, Politique de confidentialité
   - Boutique: vente de T‑shirts (personnalisation, tailles, couleurs), panier et checkout
-  - Dons: formulaire avec signature et reçu par email
+  - Dons: lien vers la campagne HelloAsso
   - **Nouveau**: Système d'inscription avec intégration Airtable
   - **Nouveau**: Interface d'administration pour la gestion des adhérents et validation des licences
 
 - **Technique**
   - Design responsive (Tailwind), animations (Framer Motion)
   - Paiements sécurisés avec Stripe (PaymentIntent, EUR uniquement)
-  - Emails transactionnels via EmailJS et notifications d'order via Formspree
+  - Emails transactionnels via Resend et notifications d'order via Formspree
   - **Nouveau**: Intégration Airtable pour la gestion des inscriptions et adhérents
   - **Nouveau**: Système d'authentification admin
   - SEO, Open Graph/Twitter Cards, sitemap et robots configurés
@@ -67,7 +67,7 @@ L'accent est mis sur l'encadrement diplômé, la progression et la sécurité à
 - **Langage**: TypeScript
 - **UI**: Tailwind CSS, Framer Motion, Lucide Icons
 - **Paiements**: Stripe (`stripe` SDK Node et `@stripe/react-stripe-js`)
-- **Emails**: EmailJS (@emailjs/browser) pour les dons, Resend pour les confirmations de commande
+- **Emails**: Resend pour les confirmations de commande
 - **Formulaires**: Formspree
 - **Base de données**: Airtable (gestion des inscriptions et adhérents)
 - **Authentification**: Système d'authentification admin personnalisé
@@ -109,10 +109,6 @@ NEXT_PUBLIC_CONTACT_PHONE=your-phone-number
 NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_live_your_stripe_publishable_key
 STRIPE_SECRET_KEY=sk_live_your_stripe_secret_key
 
-# Configuration EmailJS
-NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_emailjs_service_id
-NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_emailjs_template_id
-NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_emailjs_public_key
 
 # Configuration Resend (pour les emails de confirmation de commande)
 RESEND_API_KEY=re_your_resend_api_key
@@ -157,9 +153,6 @@ NEXT_PUBLIC_SITE_NAME=PKBA
 NEXT_PUBLIC_CONTACT_EMAIL=your-email@domain.com
 NEXT_PUBLIC_CONTACT_PHONE=your-phone-number
 NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_live_your_stripe_key
-NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_emailjs_service_id
-NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_emailjs_template_id
-NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_emailjs_public_key
 RESEND_API_KEY=re_your_resend_api_key
 RESEND_FROM_EMAIL=noreply@your-domain.com
 NEXT_PUBLIC_FORMSPREE_CONTACT_FORM_ID=your_formspree_contact_form_id
@@ -198,11 +191,6 @@ npm run test:backend # Outil de test des endpoints backend (si clés valides)
   - Sortie: `{ clientSecret: string }`
   - Particularités: vérifie un montant valide, impose la devise `eur`, et renseigne des métadonnées d'items.
 
-- `POST /api/create-donation-intent`
-  - Entrée: `{ amount: number (cents), currency: 'eur' }`
-  - Sortie: `{ clientSecret: string }`
-  - Particularités: impose `eur`, ajoute des métadonnées de type `donation`.
-
 - **Nouveau**: `POST /api/submit-inscription`
   - Entrée: `{ nom, prenom, email, telephone, dateNaissance, adresse, codePostal, ville, licence, niveau, commentaires }`
   - Sortie: `{ success: boolean, message: string }`
@@ -230,8 +218,6 @@ PKBA/
 │  ├─ api/
 │  │  ├─ create-payment-intent/
 │  │  │  └─ route.ts
-│  │  ├─ create-donation-intent/
-│  │  │  └─ route.ts
 │  │  ├─ submit-inscription/
 │  │  │  └─ route.ts
 │  │  ├─ get-inscriptions/
@@ -258,7 +244,6 @@ PKBA/
 ├─ components/
 │  ├─ CartContext.tsx
 │  ├─ CheckoutForm.tsx
-│  ├─ DonationForm.tsx
 │  ├─ InscriptionPage.tsx
 │  ├─ InscriptionsList.tsx
 │  ├─ AdminAuth.tsx
@@ -308,9 +293,7 @@ PKBA/
   - **Nouveau**: Envoie un email de confirmation HTML formaté au client via Resend (`/api/send-order-confirmation`).
   - Affiche un message de succès détaillé sur la page avec tous les détails de la commande.
 
-- **Formulaire de don** (`components/DonationForm.tsx`)
-  - Signature manuscrite sur canvas (obligatoire), création de PaymentIntent via `/api/create-donation-intent` puis confirmation Stripe.
-  - Envoi d'un reçu/confirmation via EmailJS.
+- **Dons**: `/donations` renvoie vers HelloAsso (`CLUB.donationUrl` dans `content/club.ts`).
 
 ### Bonnes pratiques Stripe
 

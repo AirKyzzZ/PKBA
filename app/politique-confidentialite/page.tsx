@@ -104,7 +104,6 @@ const sections: LegalSection[] = [
         <ul>
           <li>Stripe (paiements)</li>
           <li>HelloAsso (dons)</li>
-          <li>EmailJS (notifications)</li>
           <li>Formspree (formulaires)</li>
           <li>Netlify (hébergement)</li>
         </ul>
