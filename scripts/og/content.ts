@@ -24,7 +24,7 @@ export const CARDS: Card[] = [
   { key: 'privatisation', title: 'Privatisez la salle', subtitle: "Jusqu'à 20 personnes, coach et matériel inclus", photo: '/images/club/img_4970.webp', position: '70% center' },
   { key: 'cours-prive', title: 'Cours privé', subtitle: 'Coaching un à un, sur rendez-vous', photo: '/images/club/img_5048.webp' },
   { key: 'covoiturage', title: 'Covoiturage', subtitle: 'Entre les familles du club', photo: '/images/club/img_4915.webp' },
-  { key: 'donations', title: 'Soutenez le club', subtitle: 'Un don, avec reçu fiscal', photo: '/images/club/img_4919.webp' },
+  { key: 'donations', title: 'Soutenez le club', subtitle: 'Un don sur HelloAsso, sans commission', photo: '/images/club/img_4919.webp' },
   ...articles.map((article) => ({
     key: `article-${article.slug}`,
     title: article.title,
