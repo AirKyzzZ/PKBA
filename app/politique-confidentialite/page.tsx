@@ -71,7 +71,7 @@ const sections: LegalSection[] = [
         <h3>Gestion des commandes</h3>
         <p>Traitement des commandes de la boutique en ligne et gestion des paiements.</p>
         <h3>Gestion des dons</h3>
-        <p>Traitement des dons, génération des reçus fiscaux et conformité aux obligations légales.</p>
+        <p>Traitement des dons et conformité aux obligations légales.</p>
         <h3>Communication</h3>
         <p>Envoi d'informations relatives aux activités du club, planning d'entraînement, et actualités.</p>
         <h3>Support client</h3>
@@ -103,6 +103,7 @@ const sections: LegalSection[] = [
         <h3>Prestataires externes</h3>
         <ul>
           <li>Stripe (paiements)</li>
+          <li>HelloAsso (dons)</li>
           <li>EmailJS (notifications)</li>
           <li>Formspree (formulaires)</li>
           <li>Netlify (hébergement)</li>
@@ -120,7 +121,7 @@ const sections: LegalSection[] = [
         <h3>Données de commande</h3>
         <p>Conservées pendant 10 ans pour des raisons comptables et fiscales.</p>
         <h3>Données de don</h3>
-        <p>Conservées pendant 10 ans pour des raisons comptables, fiscales et légales (conformité aux articles 200, 200 bis et 238 bis du code des Impôts).</p>
+        <p>Conservées pendant 10 ans pour des raisons comptables, fiscales et légales.</p>
         <h3>Données de contact</h3>
         <p>Conservées pendant 3 ans après le dernier contact.</p>
       </>

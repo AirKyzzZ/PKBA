@@ -93,15 +93,14 @@ const sections: LegalSection[] = [
     content: (
       <>
         <p>
-          PKBA accepte les dons pour soutenir ses activités associatives. Les dons sont déductibles des impôts selon les articles 200, 200 bis et 238 bis du code des Impôts. Un reçu fiscal vous sera adressé pour chaque don effectué.
+          PKBA accepte les dons pour soutenir ses activités associatives. Les dons en ligne sont collectés sur HelloAsso.
         </p>
         <p>
           <strong>Informations importantes :</strong>
         </p>
         <ul>
-          <li>Les dons sont traités de manière sécurisée via Stripe</li>
-          <li>Un reçu fiscal vous sera envoyé par email</li>
-          <li>Les informations collectées sont utilisées uniquement pour la gestion des dons et l'envoi des reçus fiscaux</li>
+          <li>Les dons sont traités de manière sécurisée via HelloAsso</li>
+          <li>Les informations collectées sont utilisées uniquement pour la gestion des dons</li>
           <li>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression de vos données</li>
         </ul>
       </>

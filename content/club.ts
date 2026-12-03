@@ -28,6 +28,7 @@ export const CLUB = {
     instagram: 'https://instagram.com/parkourbassindarcachon',
     facebook: 'https://www.facebook.com/parkourbassindarcachon' as string | null,
   },
+  donationUrl: 'https://www.helloasso.com/associations/parkour-bassin-d-arcachon/formulaires/1',
   travelTime: {
     arcachon: '15 min',
     laTeste: '10 min',

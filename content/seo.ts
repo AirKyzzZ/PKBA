@@ -63,8 +63,8 @@ export const PAGE_SEO = {
   },
   donations: {
     path: '/donations/',
-    title: 'Faire un don au club, reçu fiscal',
-    description: "Soutenez le PKBA, club de parkour associatif du Bassin d'Arcachon, avec un don sécurisé par Stripe. Reçu fiscal envoyé par email.",
+    title: 'Faire un don au club',
+    description: "Soutenez le PKBA, club de parkour associatif du Bassin d'Arcachon, avec un don sécurisé sur HelloAsso, sans commission.",
     image: 'donations',
   },
   reglement: {
