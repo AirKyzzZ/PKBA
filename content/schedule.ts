@@ -62,7 +62,7 @@ export const WEEKLY_SCHEDULE: ScheduleDay[] = [
     day: 'Jeudi',
     slots: [
       { time: '17h00 / 18h30', group: 'Prépa compét 8/12 ans', coach: 'David', category: 'prepa' },
-      { time: '18h30 / 20h00', group: 'Prépa compét +12 ans', coach: 'David', category: 'prepa' },
+      { time: '18h30 / 20h00', group: 'Prépa compét +12 ans', coach: 'Victor', category: 'prepa' },
     ],
   },
   {
