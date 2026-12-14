@@ -14,6 +14,78 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 8,
+    slug: 'etape-2-circuit-national-saint-aubin-du-cormier-podiums-pkba',
+    title: 'Étape 2 du Circuit national : quatre podiums à Saint-Aubin-du-Cormier',
+    excerpt:
+      "Une victoire pour Esaya, trois deuxièmes places pour Tilio, Matéo et Noann, et un club présent jusqu'à la table des juges et au micro : retour sur l'étape 2 du Circuit national FFGym, près de Rennes.",
+    content: `
+      <p class="mb-6">Les <strong>12 et 13 décembre</strong>, cap sur la Bretagne. Le complexe sportif de la Jouserie, à <strong>Saint-Aubin-du-Cormier</strong>, près de Rennes, accueillait la <strong>deuxième étape du Circuit national FFGym 2026/2027</strong>, qualificative pour le Championnat de France. Le freestyle se disputait le samedi, le speed run le dimanche. Neuf traceurs du club étaient engagés en Parkour Freestyle, et ils rentrent sur le Bassin avec <strong>quatre podiums, dont une victoire</strong>.</p>
+
+      <h2 class="text-2xl font-cheddar font-bold text-gray-900 mb-4 mt-8">Quatre podiums, dont une victoire</h2>
+
+      <div class="bg-amber-50 border-l-4 border-amber-400 p-6 rounded-r-lg my-8">
+        <h3 class="text-xl font-cheddar font-bold text-gray-900 mb-3">🏆 Les podiums PKBA</h3>
+        <ul class="space-y-2 text-gray-800 font-montserrat">
+          <li>🥇 <strong>Esaya Kety</strong>, 1er sur 13 en Parkour Freestyle 15-17 ans hommes (performance) avec 65,900</li>
+          <li>🥈 <strong>Tilio Ferreira</strong>, 2e sur 13 en Parkour Freestyle 18 ans et plus hommes (performance) avec 73,300</li>
+          <li>🥈 <strong>Matéo Colantuano</strong>, 2e sur 20 en Parkour Freestyle 12-14 ans hommes (fédéral) avec 61,500</li>
+          <li>🥈 <strong>Noann Le Borgne</strong>, 2e sur 5 en Parkour Freestyle 12-14 ans hommes (performance) avec 61,300</li>
+        </ul>
+      </div>
+
+      <p class="mb-6">Un mois après sa 4e place en finale internationale à la NFX de Rouen, <strong>Esaya</strong> monte cette fois sur la plus haute marche. <strong>Tilio</strong>, sorti sur une talonnade à Rouen, revient avec un <strong>73,300</strong>, la meilleure note du club sur le week-end. Et chez les 12-14 ans, <strong>Matéo</strong> et <strong>Noann</strong> prennent tous les deux l'argent, en fédéral et en performance : la relève est là.</p>
+
+      <img src="/images/etape-2-medailles-equipe-pkba.jpg" alt="L'équipe du PKBA avec ses médailles dans la salle de Saint-Aubin-du-Cormier" width="1080" height="1290" loading="lazy" class="mx-auto my-8 h-auto w-full max-w-md rounded-2xl" />
+
+      <div class="bg-gray-50 border-l-4 border-gray-300 p-6 rounded-r-lg my-8">
+        <h3 class="text-xl font-cheddar font-bold text-gray-900 mb-3">Les autres résultats</h3>
+        <ul class="space-y-2 text-gray-800 font-montserrat">
+          <li><strong>Julian Quattrocchi</strong>, 4e sur 5 en Parkour Freestyle 12-14 ans hommes (performance) avec 60,400</li>
+          <li><strong>Milan Terrade-Prior</strong>, 6e sur 13 en Parkour Freestyle 18 ans et plus hommes (performance) avec 65,500</li>
+          <li><strong>Viktor Terrou</strong>, 7e sur 30 en Parkour Freestyle 18 ans et plus hommes (fédéral) avec 62,650</li>
+          <li><strong>Mathys Labbe</strong>, 17e sur 20 en Parkour Freestyle 12-14 ans hommes (fédéral) avec 52,200</li>
+        </ul>
+      </div>
+
+      <p class="mb-6"><strong>Antoine Pressler</strong>, 6e à Rouen, n'a pas pu défendre sa place : une entorse de la cheville une semaine avant la compétition l'a contraint au forfait. Bon rétablissement Antoine, on t'attend plus fort que jamais sur la prochaine étape.</p>
+
+      <h2 class="text-2xl font-cheddar font-bold text-gray-900 mb-4 mt-8">Le PKBA aussi de l'autre côté du parcours</h2>
+
+      <p class="mb-6">Le club ne s'est pas contenté de concourir. <strong>Maxime</strong>, président du PKBA, a jugé le samedi les six premiers groupes. <strong>Viktor Terrou</strong>, en plus de sa propre compétition, a jugé l'exécution sur les deux derniers. Un mois après avoir obtenu leur niveau 2 de juge parkour, les voilà tous les deux à la table.</p>
+
+      <p class="mb-6">Et si vous avez suivi les runs, vous avez forcément entendu <strong>Samuel Fuchs</strong> : speaker du week-end, c'est lui qui annonçait les athlètes, mettait l'ambiance au micro et décrivait les tricks en direct pendant les passages.</p>
+
+      <p class="mb-6">Sur le bord du parcours, <strong>David</strong> a coaché et accompagné toute la troupe pendant deux jours. Merci à lui, et merci aux familles qui ont fait la route jusqu'en Bretagne.</p>
+
+      <h2 class="text-2xl font-cheddar font-bold text-gray-900 mb-4 mt-8">Les prochains rendez-vous</h2>
+
+      <div class="bg-amber-50 border-l-4 border-amber-400 p-6 rounded-r-lg my-8">
+        <h3 class="text-xl font-cheddar font-bold text-gray-900 mb-3">📌 À noter dans vos agendas</h3>
+        <ul class="space-y-2 text-gray-800 font-montserrat">
+          <li>⛄ <strong>Du 21 au 23 et du 28 au 30 décembre</strong> : stage de parkour des vacances de Noël au hangar</li>
+          <li>🎉 <strong>Samedi 16 janvier</strong> : challenge interne PKBA et fête de la nouvelle année</li>
+          <li>🏆 <strong>30 et 31 janvier, puis 20 et 21 mars</strong> : étapes 3 et 4 du Circuit national</li>
+          <li>🇫🇷 <strong>5 et 6 juin 2027</strong> : finale du Championnat de France</li>
+        </ul>
+      </div>
+
+      <p class="mb-6">Les inscriptions au <strong>stage de Noël</strong> sont ouvertes sur la <a href="/stage" class="text-primary hover:underline font-semibold">page stage</a>, et tout le calendrier du club est sur la <a href="/planning" class="text-primary hover:underline font-semibold">page planning</a>.</p>
+
+      <h2 class="text-2xl font-cheddar font-bold text-gray-900 mb-4 mt-8">Soutenir nos traceurs</h2>
+
+      <p class="mb-6">Chaque étape, ce sont des engagements, de la route et des nuits d'hôtel. Emmener nos athlètes en compétition partout en France fait partie des quatre choses que financent vos dons, avec le matériel, des cotisations modérées et la formation des coachs et des juges. Notre premier objectif : <strong>1 000 € d'ici le 31 décembre</strong>. Petit ou grand, chaque don compte, et il se fait en deux minutes sur la <a href="/donations" class="text-primary hover:underline font-semibold">page dons</a>.</p>
+
+      <p class="mb-6 mt-8">Bravo à nos neuf traceurs, et rendez-vous fin janvier pour l'étape 3. 🚀</p>
+    `,
+    category: 'bilan',
+    date: '2026-12-13',
+    author: 'Équipe PKBA',
+    readTime: '4 min',
+    image: '/images/etape-2-circuit-national-saint-aubin-pkba.jpg',
+    featured: true,
+  },
+  {
     id: 7,
     slug: 'assemblee-generale-2026-nouveau-bureau-nfx-rouen-pkba',
     title: 'Assemblée générale, nouveau bureau et NFX à Rouen : un mois de novembre chargé au PKBA',
@@ -125,7 +197,7 @@ export const articles: Article[] = [
         <h3 class="text-xl font-cheddar font-bold text-gray-900 mb-3">📌 À noter dans vos agendas</h3>
         <ul class="space-y-2 text-gray-800 font-montserrat">
           <li>❤️ <strong>Samedi 5 décembre</strong> : Téléthon de Gujan-Mestras avec le club de pentathlon, de 10h à 16h, et un speed run à 2 € intégralement reversés</li>
-          <li>🎄 <strong>Samedi 12 décembre</strong> : challenge interne PKBA et fête de Noël, groupe par groupe</li>
+          <li>🎉 <strong>Samedi 16 janvier</strong> : challenge interne PKBA et fête de la nouvelle année</li>
           <li>🏆 <strong>12 et 13 décembre, 30 et 31 janvier, 20 et 21 mars</strong> : étapes suivantes du Circuit national, lieux à préciser</li>
           <li>⛄ <strong>Du 21 au 23 et du 28 au 30 décembre</strong> : stage de parkour des vacances de Noël au hangar</li>
           <li>🇫🇷 <strong>5 et 6 juin 2027</strong> : finale du Championnat de France, lieu à confirmer</li>
@@ -211,7 +283,7 @@ export const articles: Article[] = [
         <ul class="space-y-2 text-gray-800 font-montserrat">
           <li>📋 <strong>Vendredi 6 novembre, 19h</strong> : assemblée générale du club, au local</li>
           <li>🏆 <strong>Du 12 au 15 novembre</strong> : NFX 2026, l'open international de Rouen, avec le groupe compétition</li>
-          <li>🎄 <strong>Samedi 12 décembre</strong> : challenge interne PKBA et fête de Noël, groupe par groupe, avec les familles</li>
+          <li>🎉 <strong>Samedi 16 janvier</strong> : challenge interne PKBA et fête de la nouvelle année, avec les familles</li>
           <li>🇫🇷 <strong>5 et 6 juin 2027</strong> : finale du Championnat de France de Parkour (lieu à confirmer)</li>
           <li>🎉 <strong>Samedi 12 juin 2027</strong> : gala de fin de saison au local</li>
         </ul>
