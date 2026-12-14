@@ -70,7 +70,7 @@ export const events: ClubEvent[] = [
     type: 'autre',
     startDate: '2026-12-05',
     time: '10h-16h',
-    location: 'Gujan-Mestras, lieu exact à confirmer',
+    location: 'Club house de Chante Cigale, Gujan-Mestras',
     description: 'Le PKBA participe au Téléthon avec le club de pentathlon moderne. Un parcours en trois étapes, speed run, modules de parkour et tir au pistolet laser sur cible. Le tour coûte 2 € et tout est reversé à l\'AFM-Téléthon. Ouvert à tous, petits et grands.',
   },
   {
