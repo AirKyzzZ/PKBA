@@ -47,7 +47,7 @@ p { text-wrap: balance; font-size: 30px; font-weight: 600; color: rgba(255,255,2
 .url { position: absolute; right: 56px; bottom: 56px; font-weight: 700; font-size: 22px; padding: 12px 22px; border-radius: 999px; background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.35); }
 `
 
-const escape = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\d) (ans|h|€)/g, '$1\u00a0$2').replace(/Gujan-Mestras/g, 'Gujan\u2011Mestras')
+const escape = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\d) (ans|h|€)/g, '$1\u00a0$2').replace(/ ([:!?])/g, '\u00a0$1').replace(/Gujan-Mestras/g, 'Gujan\u2011Mestras')
 
 const html = async (card) => {
   const size = card.title.length > 60 ? 'xlong' : card.title.length > 30 ? 'long' : card.title.length > 18 ? 'mid' : ''
